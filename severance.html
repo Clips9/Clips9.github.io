@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퇴직금 계산기 - 예상 퇴직금 간편 계산 | 척척계산기</title>
+<meta name="description" content="입사일, 퇴사일, 최근 3개월 급여, 연간 상여금과 연차수당으로 근로기준법 방식의 예상 퇴직금을 계산합니다. 퇴직금 지급 조건도 정리.">
+<link rel="canonical" href="https://clips9.github.io/severance.html">
+<meta property="og:title" content="퇴직금 계산기 - 예상 퇴직금 간편 계산"><meta property="og:description" content="입사일, 퇴사일, 최근 3개월 급여, 연간 상여금과 연차수당으로 근로기준법 방식의 예상 퇴직금을 계산합니다. 퇴직금 지급 조건도 정리."><meta property="og:type" content="website"><meta property="og:url" content="https://clips9.github.io/severance.html">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap"><a class="logo" href="./">척척<span>계산기</span></a><nav><a href="./">전체 계산기</a><a href="about.html">소개</a></nav></div></header>
+<main><div class="wrap">
+<h1>퇴직금 계산기</h1><p class="lead">근로자퇴직급여 보장법의 계산 방식으로 예상 퇴직금을 알려 드려요.</p>
+<div class="card"><div class="row"><div><label for="s">입사일</label><input type="date" id="s" value="2022-03-02"></div>
+<div><label for="e">퇴직일 (마지막 근무일 다음 날)</label><input type="date" id="e"></div></div>
+<label for="w">퇴직 전 3개월 급여 합계 (세전, 원)</label><input type="number" id="w" value="9000000" inputmode="numeric">
+<div class="row"><div><label for="b">연간 상여금 총액 (원)</label><input type="number" id="b" value="0" inputmode="numeric"></div>
+<div><label for="v">연차수당 (원)</label><input type="number" id="v" value="0" inputmode="numeric"></div></div>
+<button onclick="calc()">계산하기</button><div class="result" id="r"></div></div>
+<div class="content"><h2>퇴직금을 받을 수 있는 조건</h2><ul><li>같은 회사에서 <b>1년 이상</b> 계속 근무</li><li>4주 평균 <b>주 15시간 이상</b> 근무</li></ul><p>정규직뿐 아니라 계약직·아르바이트도 조건을 채우면 받을 수 있습니다.</p>
+<h2>계산 공식</h2><p><b>퇴직금 = 1일 평균임금 × 30일 × (재직 일수 ÷ 365)</b></p>
+<p>1일 평균임금은 퇴직 전 3개월 동안 받은 임금 총액을 그 기간의 총 일수(89~92일)로 나눈 금액입니다. 연간 상여금과 연차수당은 3개월분(×3/12)만 더합니다.</p>
+<h2>알아 두면 좋은 점</h2><ul><li>평균임금이 통상임금보다 적으면 통상임금을 기준으로 계산합니다.</li><li>퇴직금은 퇴직일로부터 14일 이내에 지급하는 것이 원칙입니다.</li><li>이 계산기는 세전 금액이며, 실제로는 퇴직소득세가 공제됩니다.</li></ul></div><div class="content"><h2>다른 계산기</h2></div><div class="grid"><a class="tool" href="age.html"><b>만 나이 계산기</b><small>생년월일만 넣으면 만 나이·연 나이·세는 나이를 한 번에</small></a><a class="tool" href="dday.html"><b>D-day 계산기</b><small>기념일·시험일까지 남은 날짜, 100일·1000일 날짜 계산</small></a><a class="tool" href="charcount.html"><b>글자수 세기</b><small>공백 포함·제외 글자 수와 바이트를 실시간으로</small></a><a class="tool" href="pyeong.html"><b>평수 계산기</b><small>평 ↔ ㎡(제곱미터) 변환, 아파트 공급·전용면적 이해</small></a><a class="tool" href="loan.html"><b>대출 이자 계산기</b><small>원리금균등·원금균등·만기일시 상환 월 납입금 비교</small></a><a class="tool" href="percent.html"><b>퍼센트 계산기</b><small>몇 %인지, % 증가·감소, 할인가를 바로 계산</small></a></div>
+</div></main>
+<footer><div class="wrap"><a href="./">홈</a><a href="about.html">소개</a><a href="privacy.html">개인정보처리방침</a><br>© 2026 척척계산기 · 계산 결과는 참고용이며 실제 금액과 다를 수 있습니다.</div></footer>
+<script>const won=n=>Math.round(n).toLocaleString('ko-KR');const $=id=>document.getElementById(id);</script>
+<script>$('e').valueAsDate=new Date();
+function calc(){const s=new Date($('s').value),e=new Date($('e').value);if(isNaN(s)||isNaN(e)||e<=s)return;const days=Math.round((e-s)/864e5);
+const st=new Date(e);st.setMonth(st.getMonth()-3);const pd=Math.round((e-st)/864e5);
+const tot=(+$('w').value)+(+$('b').value)*3/12+(+$('v').value)*3/12;const avg=tot/pd;const sev=avg*30*days/365;
+let h=`<table><tr><td>재직 일수</td><td>${days.toLocaleString()}일 (약 ${(days/365).toFixed(1)}년)</td></tr><tr><td>3개월 일수</td><td>${pd}일</td></tr><tr><td>1일 평균임금</td><td>${won(avg)}원</td></tr></table>`;
+$('r').innerHTML=days<365?`<div class="big">퇴직금 대상 아님</div><div class="note">재직 기간이 1년 미만입니다.</div>`+h:`<div>예상 퇴직금 (세전)</div><div class="big">${won(sev)}원</div>`+h;$('r').classList.add('show');}</script>
+</body></html>

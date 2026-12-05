@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대출 이자 계산기 - 원리금균등·원금균등·만기일시 비교 | 척척계산기</title>
+<meta name="description" content="대출 금액, 연 이자율, 기간을 넣으면 원리금균등상환, 원금균등상환, 만기일시상환별 월 납입금과 총 이자를 비교해 줍니다.">
+<link rel="canonical" href="https://clips9.github.io/loan.html">
+<meta property="og:title" content="대출 이자 계산기 - 원리금균등·원금균등·만기일시 비교"><meta property="og:description" content="대출 금액, 연 이자율, 기간을 넣으면 원리금균등상환, 원금균등상환, 만기일시상환별 월 납입금과 총 이자를 비교해 줍니다."><meta property="og:type" content="website"><meta property="og:url" content="https://clips9.github.io/loan.html">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap"><a class="logo" href="./">척척<span>계산기</span></a><nav><a href="./">전체 계산기</a><a href="about.html">소개</a></nav></div></header>
+<main><div class="wrap">
+<h1>대출 이자 계산기</h1><p class="lead">상환 방식별로 매달 내는 돈과 총 이자를 한눈에 비교하세요.</p>
+<div class="card"><div class="row"><div><label for="a">대출 금액 (만원)</label><input type="number" id="a" value="10000" inputmode="numeric"></div>
+<div><label for="i">연 이자율 (%)</label><input type="number" id="i" value="4.5" step="0.01" inputmode="decimal"></div></div>
+<div class="row"><div><label for="n">대출 기간 (개월)</label><input type="number" id="n" value="360" inputmode="numeric"></div>
+<div><label for="g">거치 기간 (개월)</label><input type="number" id="g" value="0" inputmode="numeric"></div></div>
+<button onclick="calc()">계산하기</button><div class="result" id="r"></div></div>
+<div class="content"><h2>상환 방식별 차이</h2><ul>
+<li><b>원리금균등상환</b>: 매달 내는 돈(원금+이자)이 똑같습니다. 계획 세우기 쉬워 주택담보대출에서 가장 많이 씁니다.</li>
+<li><b>원금균등상환</b>: 원금을 똑같이 나눠 갚고 이자는 남은 원금에 붙습니다. 처음 부담이 크지만 <b>총 이자는 가장 적습니다.</b></li>
+<li><b>만기일시상환</b>: 매달 이자만 내다가 만기에 원금을 한 번에 갚습니다. 월 부담은 작지만 총 이자가 가장 많습니다.</li></ul>
+<h2>거치 기간이란?</h2><p>대출 초기에 이자만 내고 원금 상환을 미루는 기간입니다. 거치 기간 동안에는 원금이 줄지 않아 전체 이자는 늘어납니다.</p>
+<p class="note">실제 대출은 금리 변동, 중도상환수수료, 납입일 등에 따라 금액이 달라질 수 있습니다.</p></div><div class="content"><h2>다른 계산기</h2></div><div class="grid"><a class="tool" href="age.html"><b>만 나이 계산기</b><small>생년월일만 넣으면 만 나이·연 나이·세는 나이를 한 번에</small></a><a class="tool" href="dday.html"><b>D-day 계산기</b><small>기념일·시험일까지 남은 날짜, 100일·1000일 날짜 계산</small></a><a class="tool" href="charcount.html"><b>글자수 세기</b><small>공백 포함·제외 글자 수와 바이트를 실시간으로</small></a><a class="tool" href="pyeong.html"><b>평수 계산기</b><small>평 ↔ ㎡(제곱미터) 변환, 아파트 공급·전용면적 이해</small></a><a class="tool" href="severance.html"><b>퇴직금 계산기</b><small>입사일·퇴사일·급여로 예상 퇴직금 계산</small></a><a class="tool" href="percent.html"><b>퍼센트 계산기</b><small>몇 %인지, % 증가·감소, 할인가를 바로 계산</small></a></div>
+</div></main>
+<footer><div class="wrap"><a href="./">홈</a><a href="about.html">소개</a><a href="privacy.html">개인정보처리방침</a><br>© 2026 척척계산기 · 계산 결과는 참고용이며 실제 금액과 다를 수 있습니다.</div></footer>
+<script>const won=n=>Math.round(n).toLocaleString('ko-KR');const $=id=>document.getElementById(id);</script>
+<script>function calc(){const P=+$('a').value*10000,r=+$('i').value/100/12,N=+$('n').value,G=Math.min(+$('g').value||0,N-1);if(!(P>0&&N>0))return;const M=N-G;
+const gi=P*r*G;let pm=r?P*r*Math.pow(1+r,M)/(Math.pow(1+r,M)-1):P/M;const t1=gi+pm*M-P;
+const t2=gi+P*r*(M+1)/2;const f2=P/M+P*r;const t3=P*r*N;
+$('r').innerHTML=`<table><tr><th>방식</th><th>월 납입금</th><th>총 이자</th></tr>
+<tr><td>원리금균등</td><td>${won(pm)}원${G?'<br><small>거치중 '+won(P*r)+'원</small>':''}</td><td>${won(t1)}원</td></tr>
+<tr><td>원금균등</td><td>첫 달 ${won(f2)}원<br><small>마지막 ${won(P/M*(1+r))}원</small></td><td>${won(t2)}원</td></tr>
+<tr><td>만기일시</td><td>${won(P*r)}원<br><small>만기에 원금 ${won(P)}원</small></td><td>${won(t3)}원</td></tr></table>`;$('r').classList.add('show');}</script>
+</body></html>
