@@ -14,7 +14,8 @@
 <div class="ptitle"><span class="ico big c-work">💼</span><div><h1>퇴직금 계산기</h1><p class="lead">근로자퇴직급여 보장법의 계산 방식으로 예상 퇴직금을 알려 드려요.</p></div></div>
 <div class="card"><div class="row"><div><label for="s">입사일</label><input type="date" id="s" value="2022-03-02"></div>
 <div><label for="e">퇴직일 (마지막 근무일 다음 날)</label><input type="date" id="e"></div></div>
-<label for="w">퇴직 전 3개월 급여 합계 (세전, 원)</label><input type="number" id="w" value="9000000" inputmode="numeric">
+<div class="row"><div><label for="mw">월 급여 (세전, 원)</label><input type="number" id="mw" inputmode="numeric" placeholder="넣으면 3개월 합계 자동 계산"></div>
+<div><label for="w">퇴직 전 3개월 급여 합계 (세전, 원)</label><input type="number" id="w" value="9000000" inputmode="numeric"></div></div>
 <div class="row"><div><label for="b">연간 상여금 총액 (원)</label><input type="number" id="b" value="0" inputmode="numeric"></div>
 <div><label for="v">연차수당 (원)</label><input type="number" id="v" value="0" inputmode="numeric"></div></div>
 <button onclick="calc()">계산하기</button><div class="result" id="r"></div></div>
@@ -31,4 +32,6 @@ const st=new Date(e);st.setMonth(st.getMonth()-3);const pd=Math.round((e-st)/864
 const tot=(+$('w').value)+(+$('b').value)*3/12+(+$('v').value)*3/12;const avg=tot/pd;const sev=avg*30*days/365;
 let h=`<table><tr><td>재직 일수</td><td>${days.toLocaleString()}일 (약 ${(days/365).toFixed(1)}년)</td></tr><tr><td>3개월 일수</td><td>${pd}일</td></tr><tr><td>1일 평균임금</td><td>${won(avg)}원</td></tr></table>`;
 $('r').innerHTML=days<365?`<div class="big">퇴직금 대상 아님</div><div class="note">재직 기간이 1년 미만입니다.</div>`+h:`<div>예상 퇴직금 (세전)</div><div class="big">${won(sev)}원</div>`+h;$('r').classList.add('show');}</script>
+<script>$('mw').addEventListener('input',()=>{const v=+$('mw').value;if(v>0){$('w').value=Math.round(v*3);$('w').dispatchEvent(new Event('input',{bubbles:true}))}});</script>
+<script src="ux.js"></script>
 </body></html>

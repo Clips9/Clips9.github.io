@@ -32,4 +32,5 @@
 const mif=10*w+6.25*h-5*a+(g==='m'?5:-161);const hb=g==='m'?88.362+13.397*w+4.799*h-5.677*a:447.593+9.247*w+3.098*h-4.330*a;const t=mif*f;
 $('o').innerHTML=`<table><tr><td><b>기초대사량 (미플린)</b></td><td><b>${won(mif)} kcal</b></td></tr><tr><td>기초대사량 (해리스-베네딕트)</td><td>${won(hb)} kcal</td></tr><tr><td><b>하루 유지 칼로리 (활동대사량)</b></td><td><b>${won(t)} kcal</b></td></tr><tr><td>감량 목표 (−500kcal)</td><td>${won(Math.max(t-500,mif))} kcal</td></tr><tr><td>증량 목표 (+300kcal)</td><td>${won(t+300)} kcal</td></tr></table><div class="note">감량 칼로리는 기초대사량 아래로 내려가지 않게 표시했습니다.</div>`;$('o').classList.add('show')};
 ['g','a','h','w','act'].forEach(id=>{$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});</script>
+<script src="ux.js"></script>
 </body></html>

@@ -30,4 +30,5 @@ const calc=()=>{let tot=0,ot=0,reg=0,nt=0,rows='',warn=[];[...$('days').children
 if(!tot){$('o').classList.remove('show');return}const wk=Math.max(0,reg-2400);ot+=wk;
 $('o').innerHTML=`<table>${rows}</table><table><tr><td><b>주간 총 근로시간</b></td><td><b>${hm(tot)}</b></td></tr><tr><td>기본 근로시간 (하루 8·주 40시간 이내)</td><td>${hm(tot-ot)}</td></tr><tr><td>연장근로 시간</td><td>${hm(ot)}</td></tr><tr><td>야간근로 시간 (22시~06시)</td><td>${hm(nt)}</td></tr></table>${ot>720?'<div class="note">⚠️ 연장근로가 주 12시간을 넘습니다.</div>':''}${warn.length?'<div class="note">⚠️ '+warn.join('·')+'요일은 근로시간에 비해 휴게시간이 법정 기준(4시간당 30분, 8시간당 1시간)보다 짧습니다.</div>':''}`;$('o').classList.add('show')};
 $('days').addEventListener('input',calc);$('days').addEventListener('change',calc);calc();</script>
+<script src="ux.js"></script>
 </body></html>

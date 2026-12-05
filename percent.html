@@ -26,4 +26,5 @@ on(['a1','b1'],()=>{const a=+$('a1').value,b=+$('b1').value;$('o1').textContent=
 on(['a2','b2'],()=>{const a=+$('a2').value,b=+$('b2').value;$('o2').textContent=b?f(a/b*100)+'%':'-'});
 on(['a3','b3'],()=>{const a=+$('a3').value,b=+$('b3').value;$('o3').textContent=a?(b>=a?'▲ ':'▼ ')+f(Math.abs((b-a)/a*100))+'%':'-'});
 on(['a4','b4'],()=>{const a=+$('a4').value,b=+$('b4').value;$('o4').textContent=$('a4').value?won(a*(1-b/100))+'원 ('+won(a*b/100)+'원 할인)':'-'});</script>
+<script src="ux.js"></script>
 </body></html>

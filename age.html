@@ -30,4 +30,5 @@ let a=t.getFullYear()-b.getFullYear();const bd=new Date(t.getFullYear(),b.getMon
 const y=t.getFullYear()-b.getFullYear();let nb=new Date(t.getFullYear(),b.getMonth(),b.getDate());if(nb<=t)nb=new Date(t.getFullYear()+1,b.getMonth(),b.getDate());
 const left=Math.ceil((nb-t)/864e5);const lived=Math.floor((t-b)/864e5);
 $('r').innerHTML=`<div>만 나이</div><div class="big">${a}세</div><table><tr><td>연 나이</td><td>${y}세</td></tr><tr><td>세는 나이</td><td>${y+1}세</td></tr><tr><td>다음 생일까지</td><td>${left}일</td></tr><tr><td>태어난 지</td><td>${lived.toLocaleString()}일째</td></tr></table>`;$('r').classList.add('show');}</script>
+<script src="ux.js"></script>
 </body></html>

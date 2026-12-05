@@ -31,4 +31,5 @@ const tr=[];let i=0,j=0;while(i<db.length&&j<cr.length){const m=Math.min(db[i].b
 const bl=ps.map(p=>{const b=p.v-sh;return `<tr><td>${p.n} (${won(p.v)}원 결제)</td><td>${Math.abs(b)<0.5?'정산 없음':b>0?'받을 돈 '+won(R(b))+'원':'보낼 돈 '+won(R(-b))+'원'}</td></tr>`}).join('');
 $('o').innerHTML=`<table><tr><td>전체 결제 금액</td><td>${won(tot)}원</td></tr><tr><td><b>1인당 부담액 (${ps.length}명)</b></td><td><b>${won(sh)}원</b></td></tr></table><table>${bl}</table><table><tr><td><b>보낼 사람 → 받을 사람</b></td><td><b>송금액</b></td></tr>${tr.join('')||'<tr><td colspan="2">보낼 돈이 없습니다.</td></tr>'}</table><div class="note">송금 ${tr.length}번이면 정산이 끝납니다. 반올림 때문에 몇십 원 차이가 날 수 있어요.</div>`;$('o').classList.add('show')};
 row('A',300000);row('B',90000);row('C',0);$('add').addEventListener('click',()=>{row('','');calc()});$('u').addEventListener('change',calc);calc();</script>
+<script src="ux.js"></script>
 </body></html>

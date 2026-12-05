@@ -33,4 +33,5 @@ function toMonth(){const h=+$('h').value,w=+$('w').value;if(!(h>0&&w>0))return;c
 $('r1').innerHTML=`<div>월급 (주휴수당 포함)</div><div class="big">${won(m)}원</div><table><tr><td>월 환산 시간</td><td>${mh}시간</td></tr><tr><td>주휴시간 (주)</td><td>${ju.toFixed(1)}시간${w<15?' (주 15시간 미만: 없음)':''}</td></tr><tr><td>주급</td><td>${won(h*(w+ju))}원</td></tr><tr><td>연봉 (×12)</td><td>${won(m*12)}원</td></tr><tr><td>2026 최저임금 대비</td><td>${h>=MIN?'✔ 충족':'✘ 미달 ('+won(MIN-h)+'원 부족)'}</td></tr></table>`;$('r1').classList.add('show');}
 function toHour(){const m=+$('m').value,w=+$('w2').value;if(!(m>0&&w>0))return;const {mh}=hrs(w);const h=m/mh;
 $('r2').innerHTML=`<div>환산 시급</div><div class="big">${won(h)}원</div><table><tr><td>월 환산 시간</td><td>${mh}시간</td></tr><tr><td>2026 최저임금 대비</td><td>${h>=MIN?'✔ 충족':'✘ 미달'}</td></tr></table>`;$('r2').classList.add('show');}</script>
+<script src="ux.js"></script>
 </body></html>

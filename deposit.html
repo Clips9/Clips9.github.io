@@ -25,4 +25,5 @@
 <script>function calc(){const P=+$('p').value*10000,r=+$('r').value/100,n=+$('n').value,t=+$('t').value;if(!(P>0&&n>0))return;
 const s=P*r*n/12,c=P*(Math.pow(1+r/12,n)-1);const row=(nm,i)=>{const tx=Math.floor(i*t);return `<tr><td>${nm}</td><td>${won(i)}원</td><td>${won(i-tx)}원</td><td>${won(P+i-tx)}원</td></tr>`};
 $('o').innerHTML=`<table><tr><th>방식</th><th>세전 이자</th><th>세후 이자</th><th>세후 수령액</th></tr>${row('단리',s)}${row('월복리',c)}</table>`;$('o').classList.add('show');}</script>
+<script src="ux.js"></script>
 </body></html>

@@ -24,4 +24,5 @@
 <script>const show=(s,v)=>{$('o').innerHTML=`<table><tr><td>공급가액</td><td>${won(s)}원</td></tr><tr><td>부가세 (10%)</td><td>${won(v)}원</td></tr><tr><td><b>합계금액</b></td><td><b>${won(s+v)}원</b></td></tr></table>`};
 $('a').addEventListener('input',()=>{const s=Math.floor(+$('a').value);if(!s){return}const v=Math.floor(s*0.1);$('b').value=s+v;show(s,v)});
 $('b').addEventListener('input',()=>{const t=Math.floor(+$('b').value);if(!t){return}const s=Math.floor(t*10/11);$('a').value=s;show(s,t-s)});</script>
+<script src="ux.js"></script>
 </body></html>

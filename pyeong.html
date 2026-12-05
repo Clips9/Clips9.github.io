@@ -24,4 +24,5 @@
 <script>const won=n=>Math.round(n).toLocaleString('ko-KR');const $=id=>document.getElementById(id);</script>
 <script>const K=3.305785;$('p').addEventListener('input',()=>{const v=parseFloat($('p').value);$('m2').value=isNaN(v)?'':(v*K).toFixed(2);});
 $('m2').addEventListener('input',()=>{const v=parseFloat($('m2').value);$('p').value=isNaN(v)?'':(v/K).toFixed(2);});</script>
+<script src="ux.js"></script>
 </body></html>

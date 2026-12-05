@@ -31,4 +31,5 @@ const add=k=>{const y=da.getUTCFullYear(),m=da.getUTCMonth()+k,last=new Date(Dat
 const tot=n+1,fw=Math.floor(tot/7);let wd=fw*5;const s0=da.getUTCDay();for(let k=0;k<tot%7;k++){const w=(s0+k)%7;if(w>0&&w<6)wd++}
 $('o').innerHTML=`<table><tr><td>시작일</td><td>${fmt(a)}</td></tr><tr><td>종료일</td><td>${fmt(b)}</td></tr><tr><td><b>날짜 차이</b></td><td><b>${n.toLocaleString('ko-KR')}일</b></td></tr><tr><td>시작일·종료일 모두 포함</td><td>${tot.toLocaleString('ko-KR')}일</td></tr><tr><td>주 단위</td><td>${Math.floor(n/7)}주 ${n%7}일</td></tr><tr><td>개월 단위</td><td>${Math.floor(mo/12)?Math.floor(mo/12)+'년 ':''}${mo%12}개월 ${rd}일</td></tr><tr><td>평일 (월~금, 양 끝 포함)</td><td>${wd.toLocaleString('ko-KR')}일</td></tr><tr><td>주말 (토·일)</td><td>${(tot-wd).toLocaleString('ko-KR')}일</td></tr></table>${sw?'<div class="note">종료일이 시작일보다 빨라서 두 날짜를 바꿔 계산했습니다.</div>':''}<div class="note">평일 수에서 공휴일은 빼지 않았습니다.</div>`;$('o').classList.add('show')};
 ['s','e'].forEach(id=>{$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});</script>
+<script src="ux.js"></script>
 </body></html>

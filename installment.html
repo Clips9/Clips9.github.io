@@ -30,4 +30,5 @@
 const pm=Math.floor(p/n);let bal=p,fee=0,rows='';for(let k=1;k<=n;k++){const pr=k===n?bal:pm;const fe=k<=f?0:Math.floor(bal*r/12);rows+=`<tr><td>${k}회</td><td>${won(pr)}원</td><td>${won(fe)}원</td><td>${won(pr+fe)}원</td></tr>`;fee+=fe;bal-=pr}
 $('o').innerHTML=`<table><tr><td>결제 금액</td><td>${won(p)}원</td></tr><tr><td><b>총 할부 수수료</b></td><td><b>${won(fee)}원</b></td></tr><tr><td>총 납부 금액</td><td>${won(p+fee)}원</td></tr><tr><td>원금 대비 수수료 부담</td><td>${(fee/p*100).toFixed(2)}%</td></tr></table><table><tr><td><b>회차</b></td><td><b>원금</b></td><td><b>수수료</b></td><td><b>납부액</b></td></tr>${rows}</table><div class="note">원금 균등 분할, 월 단위(연율÷12)로 계산한 참고값이며 원 단위 미만은 버렸습니다. 끝수는 마지막 회차 원금에 더했습니다.</div>`;$('o').classList.add('show')};
 ['p','n','r','f'].forEach(id=>$(id).addEventListener('input',calc));</script>
+<script src="ux.js"></script>
 </body></html>

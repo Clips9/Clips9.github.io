@@ -28,4 +28,5 @@ $('r1').innerHTML=`<div class="big">${n>0?'D-'+n:n==0?'D-Day':'D+'+(-n)}</div><d
 function d2(){const m=new Date($('m').value);if(isNaN(m))return;let h='<table><tr><th>기념일</th><th>날짜</th></tr>';
 [50,100,200,300,365,500,1000,2000,3000].forEach(k=>{const d=new Date(m);d.setDate(d.getDate()+k-1);h+=`<tr><td>${k}일${k==365?' (1주년 전날)':''}</td><td>${fmt(d)}</td></tr>`});
 $('r2').innerHTML=h+'</table>';$('r2').classList.add('show');}</script>
+<script src="ux.js"></script>
 </body></html>

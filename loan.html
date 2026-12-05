@@ -33,4 +33,5 @@ $('r').innerHTML=`<table><tr><th>방식</th><th>월 납입금</th><th>총 이자
 <tr><td>원리금균등</td><td>${won(pm)}원${G?'<br><small>거치중 '+won(P*r)+'원</small>':''}</td><td>${won(t1)}원</td></tr>
 <tr><td>원금균등</td><td>첫 달 ${won(f2)}원<br><small>마지막 ${won(P/M*(1+r))}원</small></td><td>${won(t2)}원</td></tr>
 <tr><td>만기일시</td><td>${won(P*r)}원<br><small>만기에 원금 ${won(P)}원</small></td><td>${won(t3)}원</td></tr></table>`;$('r').classList.add('show');}</script>
+<script src="ux.js"></script>
 </body></html>

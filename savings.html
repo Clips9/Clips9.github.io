@@ -26,4 +26,5 @@
 <script>function calc(){const p=+$('p').value,r=+$('r').value/100,n=+$('n').value,t=+$('t').value;if(!(p>0&&n>0))return;
 const pr=p*n,it=p*r/12*n*(n+1)/2,tax=Math.floor(it*t);
 $('o').innerHTML=`<div>세후 만기 수령액</div><div class="big">${won(pr+it-tax)}원</div><table><tr><td>원금 합계</td><td>${won(pr)}원</td></tr><tr><td>세전 이자</td><td>${won(it)}원</td></tr><tr><td>이자 과세</td><td>-${won(tax)}원</td></tr><tr><td>세후 이자</td><td>${won(it-tax)}원</td></tr></table>`;$('o').classList.add('show');}</script>
+<script src="ux.js"></script>
 </body></html>

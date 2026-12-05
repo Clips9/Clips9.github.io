@@ -34,4 +34,5 @@
 const k=sm?{o:1,n:0,a:1,b:1}:{o:1.5,n:0.5,a:1.5,b:2};const vo=h*k.o*o,vn=h*k.n*n,va=h*k.a*a,vb=h*k.b*b,s=vo+vn+va+vb;
 $('o').innerHTML=`<div>추가로 받을 수당 합계</div><div class="big">${won(s)}원</div><table><tr><td>통상시급</td><td>${won(h)}원</td></tr><tr><td>연장 ${o}시간 × ${k.o}배</td><td>${won(vo)}원</td></tr><tr><td>야간 ${n}시간 × ${k.n}배 가산</td><td>${won(vn)}원</td></tr><tr><td>휴일 ${a}시간 × ${k.a}배</td><td>${won(va)}원</td></tr><tr><td>휴일 초과 ${b}시간 × ${k.b}배</td><td>${won(vb)}원</td></tr></table>${sm?'<div class="note">5인 미만 사업장은 가산 없이 일한 시간만큼 기본 시급으로 계산했습니다.</div>':''}`;$('o').classList.add('show');}</script>
 <script>$('hb').addEventListener('change',()=>{const m=$('hb').value==='m';$('hl').textContent=m?'월 통상임금 (원)':'통상시급 (원)';const v=+$('h').value;if(v)$('h').value=m?Math.round(v*209):Math.round(v/209);if($('o').classList.contains('show'))calc()});</script>
+<script src="ux.js"></script>
 </body></html>
