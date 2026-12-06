@@ -24,4 +24,13 @@
   document.addEventListener('input',function(e){hint(e.target)});
   document.addEventListener('change',function(e){if(e.target.matches('select'))setTimeout(function(){document.querySelectorAll('input[type=number]').forEach(hint)},0);else hint(e.target)});
   document.querySelectorAll('input[type=number]').forEach(hint);
+  // 3) 계산 결과 카드 바로 아래(설명 위)에 디스플레이 광고 1개
+  try{
+    var c=document.querySelector('main .content');
+    if(c&&!document.querySelector('ins[data-ad-slot="8473365199"]')){
+      var w=document.createElement('div');w.className='ad-slot';w.style.cssText='margin:24px 0 8px;min-height:100px';
+      w.innerHTML='<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7625393455965899" data-ad-slot="8473365199" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+      c.parentNode.insertBefore(w,c);(window.adsbygoogle=window.adsbygoogle||[]).push({});
+    }
+  }catch(e){}
 })();
