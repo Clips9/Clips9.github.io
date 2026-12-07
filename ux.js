@@ -34,3 +34,18 @@
     }
   }catch(e){}
 })();
+/* 쿠팡 파트너스: 계산기별 관련 상품 바로가기 (계산 결과 카드 아래) */
+(function(){
+  try{
+    var L={"재테크 책":"jiDeYksW9Q","가계부":"jiDe0yRLfo","여행용 캐리어":"jiDe24YhvE","목쿠션":"jiDe5tbNue","탁상시계":"jiDe7I5ZOm","자격증 책":"jiDe9XBn0C","계산기":"jiDfccaxy0","저금통":"jiDfeFYdY4","주식 투자 책":"jiDfgQQAQC","카드지갑":"jiDfi4v2VU","장지갑":"jiDflnxPGK","생일 선물":"jiDfnBfkzI","기념일 선물":"jiDfpP3bbg","탁상 달력":"jiDfr5NdLg","노트":"jiDfupHQHY","수납장":"jiDfwT0b48","줄자":"jiDfzmgDbE","주방 저울":"jiDfBGbf8m","캠핑 용품":"jiDfDVZ3Se","이사 박스":"jiDfGqGAua","차량용품":"jiDfJJDPFY","블랙박스":"jiDfMu5yeW","체중계":"jiDfOPYpXM","체지방 체중계":"jiDfQ4pgQ0","닭가슴살":"jiDfTiBSoK","단백질 쉐이크":"jiDfVxrLNY","출산 준비물":"jiDfXOwpr2","임부복":"jiDfZ3hlYG","메모리폼 베개":"jiDf2mDDWu","수면안대":"jiDf4CzS4i","텀블러":"jiDf6WtEJM","생수":"jiDf9mU3FY","영수증 파일":"jiDgbM4Rt6","사무용 계산기":"jiDgepcIPQ","에너지드링크":"jiDggGyXBY"};
+    var P={salary:["재테크 책","가계부"],insurance:["가계부","재테크 책"],leave:["여행용 캐리어"],overtime:["목쿠션","에너지드링크"],severance:["재테크 책","가계부"],wage:["가계부","계산기"],worktime:["탁상시계","목쿠션"],unemployment:["자격증 책"],yearend:["영수증 파일","가계부"],holidaypay:["가계부","계산기"],loan:["재테크 책","가계부"],percent:["계산기"],savings:["저금통","가계부"],deposit:["저금통","재테크 책"],vat:["사무용 계산기","영수증 파일"],invest:["주식 투자 책","재테크 책"],installment:["카드지갑","장지갑"],lotto:["장지갑","재테크 책"],age:["생일 선물"],dday:["기념일 선물","탁상 달력"],days:["탁상 달력"],charcount:["노트"],pyeong:["수납장","줄자"],unit:["줄자","주방 저울"],dutch:["캠핑 용품"],brokerage:["이사 박스","수납장"],cartax:["차량용품","블랙박스"],bmi:["체중계","닭가슴살"],bmr:["닭가슴살","단백질 쉐이크"],pregnancy:["출산 준비물","임부복"],bodyfat:["체지방 체중계","줄자"],sleep:["메모리폼 베개","수면안대"],water:["텀블러","생수"]};
+    var pg=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+    var ks=P[pg];var card=document.querySelector('main .card');
+    if(!ks||!card||document.querySelector('.cp-box'))return;
+    var a=ks.filter(function(k){return L[k]}).map(function(k){return '<a href="https://link.coupang.com/a/'+L[k]+'" target="_blank" rel="sponsored nofollow noopener" style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border:1px solid var(--line,#e3e6eb);border-radius:12px;background:#fff;text-decoration:none;color:var(--ink,#1d2330);font-weight:600"><span>🛒 '+k+'</span><span style="font-size:13px;color:var(--pri,#2f6fed);white-space:nowrap">쿠팡에서 보기 →</span></a>'}).join('');
+    var b=document.createElement('div');b.className='cp-box';
+    b.style.cssText='margin:0 0 18px;padding:16px;border-radius:14px;background:#fffaf0;border:1px solid #f3e3bd';
+    b.innerHTML='<div style="font-weight:700;font-size:15px;margin-bottom:10px">함께 보면 좋은 상품</div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px">'+a+'</div><p style="margin:10px 0 0;font-size:12px;color:var(--sub,#5b6474)">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>';
+    card.insertAdjacentElement('afterend',b);
+  }catch(e){}
+})();
