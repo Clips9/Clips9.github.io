@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korea Severance Pay Calculator (Toejikgeum) for Foreign Workers | ChukCalc</title>
+<meta name="description" content="Calculate your Korean severance pay (퇴직금) in English. Formula, example, payment deadline and E-9 departure guarantee insurance explained.">
+<link rel="canonical" href="https://chukcalc.com/en-severance.html">
+<link rel="alternate" hreflang="en" href="https://chukcalc.com/en-severance.html"><link rel="alternate" hreflang="ko" href="https://chukcalc.com/severance.html">
+<meta property="og:title" content="Korea Severance Pay Calculator (Toejikgeum) for Foreign Workers"><meta property="og:description" content="Calculate your Korean severance pay (퇴직금) in English. Formula, example, payment deadline and E-9 departure guarantee insurance explained."><meta property="og:type" content="website"><meta property="og:url" content="https://chukcalc.com/en-severance.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#2f6fed"><meta property="og:image" content="https://chukcalc.com/og-image.png"><meta property="og:site_name" content="ChukCalc">
+<link rel="stylesheet" href="style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625393455965899" crossorigin="anonymous"></script>
+</head><body>
+<header><div class="wrap"><a class="logo" href="en.html"><img src="favicon.svg" alt="" width="32" height="32"><span>Chuk<em>Calc</em></span></a><nav><a href="en.html">Calculators for Expats</a><a href="./">한국어</a></nav></div></header>
+<main><div class="wrap">
+<div class="ptitle"><span class="ico big c-work">🎁</span><div><h1>Korea Severance Pay Calculator (Toejikgeum)</h1><p class="lead">Leaving your job in Korea? If you've worked for at least one year, you're entitled to severance pay, foreigners included. Estimate yours from your start date, end date and last three months of pay.</p></div></div>
+<div class="card"><div class="row"><div><label for="s">Start date</label><input type="date" id="s" value="2024-03-01"></div><div><label for="e">Last day of work</label><input type="date" id="e"></div></div>
+<div class="row"><div><label for="mw">Monthly salary before tax (KRW, fills the box below)</label><input type="number" id="mw" placeholder="e.g. 3000000" inputmode="numeric"></div><div><label for="w">Total pay in the last 3 months (KRW)</label><input type="number" id="w" value="9000000" inputmode="numeric"></div></div>
+<div class="row"><div><label for="b">Bonuses in the last 12 months (KRW)</label><input type="number" id="b" value="0" inputmode="numeric"></div><div><label for="v">Unused annual leave pay in the last 12 months (KRW)</label><input type="number" id="v" value="0" inputmode="numeric"></div></div>
+<div class="row"><div><label for="fx">Exchange rate (KRW per 1 USD, optional)</label><input type="number" id="fx" placeholder="e.g. 1400" inputmode="decimal"></div><div></div></div>
+<button onclick="calc()">Calculate</button><div class="result" id="r"></div></div>
+<div class="content"><h2>Who gets severance pay in Korea?</h2><p>Under the Employee Retirement Benefit Security Act, any employee who has worked for the same employer for <b>at least one year</b>, on average at least 15 hours a week, must receive severance pay (퇴직금, <i>toejikgeum</i>) when they leave. It doesn't matter whether you resign or are dismissed, or what your nationality or visa is. Foreign workers on E-9, E-7, D-10 and other visas have exactly the same right as Koreans.</p>
+<h2>The formula</h2><p><b>Severance pay = average daily wage × 30 days × (days employed ÷ 365)</b></p><ul>
+<li><b>Average daily wage</b> = total wages paid in the last 3 months ÷ number of days in those 3 months.</li>
+<li>Annual bonuses and paid-out unused annual leave from the last year are added in proportion: 3/12 of each.</li>
+<li>Roughly speaking, you get <b>one month's salary for every year you worked</b>.</li></ul>
+<h2>Example</h2><p>You worked from March 1, 2024, to February 28, 2026 (729 days), earning 3,000,000 KRW a month. Your wages for the last 3 months are 9,000,000 KRW over 92 days, an average daily wage of about 97,826 KRW. Severance pay ≈ 97,826 × 30 × 729 ÷ 365 ≈ <b>5.86 million KRW</b> before tax.</p>
+<h2>When and how is it paid?</h2><ul>
+<li>Your employer must pay within <b>14 days</b> of your last day, unless you agree on a later date.</li>
+<li>If your company has a retirement pension plan (DB or DC), the money may be paid into an IRP account in your name, which you can then withdraw.</li>
+<li><b>E-9 workers:</b> your employer pays into Departure Guarantee Insurance (출국만기보험), which you claim when you leave Korea. If the insurance is less than your legal severance pay, the employer must pay the difference.</li>
+<li>Severance pay is taxed as <b>retirement income</b>, usually at a much lower rate than salary. The amount above is before tax.</li></ul>
+<h2>What if my employer doesn't pay?</h2><p>Not paying severance on time is a violation of Korean labour law. You can file a complaint, free of charge, with the local Employment and Labor Office (call 1350, interpretation available). Foreign workers can also get free help in many languages from the Foreign Workers Support Centers and the Immigration Contact Center (1345).</p>
+<h2>FAQ</h2><p><b>I worked 11 months. Do I get anything?</b><br>No. Legally, severance pay starts at one full year of service, although some contracts are more generous.</p>
+<p><b>Does my National Pension refund replace severance pay?</b><br>No, they're completely separate. You can receive both. Check your pension refund with the <a href="en-pension-refund.html">pension refund calculator</a>.</p>
+<p>This calculator gives an estimate for reference. Your final amount depends on your actual wage records.</p></div>
+<div class="content"><h2>More calculators for life in Korea</h2></div><div class="grid"><a class="tool" href="en-salary.html" data-k="Korea Salary Calculator Take-home pay after tax, pension & insurance"><span class="ico c-money">💰</span><span><b>Korea Salary Calculator</b><small>Take-home pay after tax, pension & insurance</small></span></a><a class="tool" href="en-pension-refund.html" data-k="Korea Pension Refund Calculator National Pension lump-sum refund when leaving Korea"><span class="ico c-money">✈️</span><span><b>Korea Pension Refund Calculator</b><small>National Pension lump-sum refund when leaving Korea</small></span></a><a class="tool" href="./" data-k="Korean calculators"><span class="ico c-life">🇰🇷</span><span><b>All calculators (Korean)</b><small>30+ calculators in Korean</small></span></a></div>
+</div></main>
+<footer><div class="wrap"><div class="fbrand"><img src="favicon.svg" alt="" width="22" height="22"> ChukCalc <span>Everyday calculators for Korea</span></div><a href="en.html">Home</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><br>© 2026 ChukCalc (척척계산기) · Results are estimates for reference only and may differ from actual amounts.</div></footer>
+<script>const won=n=>Math.round(n).toLocaleString('en-US');const $=id=>document.getElementById(id);</script>
+<script>const fxv=()=>{const r=+$('fx').value;return r>0?r:0};const usd=n=>{const r=fxv();return r?' <span class="note">(≈ '+(n/r).toLocaleString('en-US',{maximumFractionDigits:0})+' USD)</span>':''};$('e').valueAsDate=new Date();
+function calc(){const s=new Date($('s').value),e=new Date($('e').value);if(isNaN(s)||isNaN(e)||e<=s)return;const days=Math.round((e-s)/864e5);
+const st=new Date(e);st.setMonth(st.getMonth()-3);const pd=Math.round((e-st)/864e5);
+const tot=(+$('w').value||0)+(+$('b').value||0)*3/12+(+$('v').value||0)*3/12;const avg=tot/pd;const sev=avg*30*days/365;
+const h='<table><tr><td>Days employed</td><td>'+days.toLocaleString('en-US')+' days (about '+(days/365).toFixed(1)+' years)</td></tr><tr><td>Days in last 3 months</td><td>'+pd+' days</td></tr><tr><td>Average daily wage</td><td>'+won(avg)+' KRW</td></tr></table>';
+$('r').innerHTML=days<365?'<div class="big">Not eligible yet</div><div class="note">You need at least one year (365 days) of service.</div>'+h:'<div>Estimated severance pay (before tax)</div><div class="big">'+won(sev)+' KRW</div><div class="note">'+usd(sev).replace(/<[^>]+>/g,'')+'</div>'+h;$('r').classList.add('show');}
+$('mw').addEventListener('input',()=>{const v=+$('mw').value;if(v>0){$('w').value=Math.round(v*3);$('w').dispatchEvent(new Event('input',{bubbles:true}))}});</script>
+<script src="ux.js"></script>
+</body></html>
