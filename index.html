@@ -21,9 +21,12 @@
 <div class="feats"><div><b>🔒 안심</b><span>입력값은 서버로 보내지 않고 내 브라우저에서만 계산</span></div><div><b>📱 어디서나</b><span>휴대폰·PC 모두 편하게</span></div><div><b>📚 설명까지</b><span>계산 원리와 알아 둘 내용 정리</span></div></div>
 <div class="content"><h2>척척계산기는 이런 곳이에요</h2>
 <p>나이를 세는 법이 바뀌었는데 내 만 나이가 몇 살인지, 전세 매물에 적힌 84㎡가 몇 평인지, 대출을 받으면 매달 얼마를 내야 하는지처럼 일상에서 자주 부딪히는 계산을 쉽게 할 수 있도록 만들었습니다.</p>
-<p>각 계산기 아래에는 계산 방법과 알아 두면 좋은 내용을 함께 정리해 두었으니, 결과만 보지 말고 원리도 한 번 읽어 보세요.</p></div>
+<p>각 계산기 아래에는 계산 방법과 알아 두면 좋은 내용을 함께 정리해 두었으니, 결과만 보지 말고 원리도 한 번 읽어 보세요.</p><h2>계산기를 고르는 방법</h2>
+<p><b>직장인 필수</b>에는 연봉 실수령액, 4대보험, 퇴직금, 연차, 실업급여, 연말정산처럼 월급과 근로 조건에 관한 계산기가 있습니다. <b>돈·금융</b>에는 대출 이자와 중도상환수수료, 대환대출, 적금·예금 이자, 연금저축 세액공제를 모았고, <b>생활·부동산</b>에는 중개수수료, 취득세, 양도소득세, 전월세 전환, 청약 가점 계산기가 있습니다. 위 검색창에 '이자', '세금', '나이'처럼 궁금한 단어를 넣으면 맞는 계산기만 골라 보여 줍니다.</p>
+<h2>기준은 이렇게 관리해요</h2>
+<p>세율·보험료율·최저임금처럼 해마다 바뀌는 값은 공공기관 발표와 법령을 확인해 반영하고 각 페이지에 기준 연도를 적어 둡니다. 계산 결과는 참고용이니, 큰돈이 걸린 결정은 금융회사나 관계 기관, 전문가에게 한 번 더 확인하세요. 오류를 발견하시면 <a href="contact.html">문의 페이지</a>로 알려 주세요.</p></div>
 </div></main>
-<footer><div class="wrap"><div class="fbrand"><img src="favicon.svg" alt="" width="22" height="22"> 척척계산기 <span>생활 계산, 척척 해결</span></div><a href="./">홈</a><a href="about.html">소개</a><a href="privacy.html">개인정보처리방침</a><br>© 2026 척척계산기 · 계산 결과는 참고용이며 실제 금액과 다를 수 있습니다.</div></footer>
+<footer><div class="wrap"><div class="fbrand"><img src="favicon.svg" alt="" width="22" height="22"> 척척계산기 <span>생활 계산, 척척 해결</span></div><a href="./">홈</a><a href="about.html">소개</a><a href="privacy.html">개인정보처리방침</a><a href="contact.html">문의</a><br>© 2026 척척계산기 · 계산 결과는 참고용이며 실제 금액과 다를 수 있습니다.</div></footer>
 <script>const won=n=>Math.round(n).toLocaleString('ko-KR');const $=id=>document.getElementById(id);</script>
 <script>$('q').addEventListener('input',()=>{const q=$('q').value.trim();let n=0;document.querySelectorAll('#tools .tool').forEach(a=>{const ok=!q||a.dataset.k.includes(q);a.style.display=ok?'':'none';if(ok)n++});document.querySelectorAll('#tools .cat').forEach(c=>{c.style.display=[...c.querySelectorAll('.tool')].some(a=>a.style.display!=='none')?'':'none'});$('none').style.display=n?'none':'block'});</script>
 </body></html>
