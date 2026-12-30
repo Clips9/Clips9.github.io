@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ham Radio Antenna Length Calculator — Dipole, EFHW, Quarter-Wave &amp; J-Pole</title>
+<meta name="description" content="Free Ham Radio antenna length calculator: half-wave dipole (468/f), EFHW, quarter-wave vertical and J-Pole lengths in feet and metres, with General presets.">
+<link rel="canonical" href="https://chukcalc.com/ham-radio-prep/tools/antenna-length/">
+<meta name="theme-color" content="#0F3327">
+
+
+<meta property="og:site_name" content="Window Maker Ham Radio Prep">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ham Radio Antenna Length Calculator — Dipole, EFHW, Quarter-Wave &amp; J-Pole">
+<meta property="og:description" content="Free Ham Radio antenna length calculator: half-wave dipole (468/f), EFHW, quarter-wave vertical and J-Pole lengths in feet and metres, with General presets.">
+<meta property="og:url" content="https://chukcalc.com/ham-radio-prep/tools/antenna-length/">
+<meta property="og:image" content="https://chukcalc.com/ham-radio-prep/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ham Radio Antenna Length Calculator — Dipole, EFHW, Quarter-Wave &amp; J-Pole">
+<meta name="twitter:description" content="Free Ham Radio antenna length calculator: half-wave dipole (468/f), EFHW, quarter-wave vertical and J-Pole lengths in feet and metres, with General presets.">
+<meta name="twitter:image" content="https://chukcalc.com/ham-radio-prep/assets/img/og-default.png">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/site.js" defer></script>
+<script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chukcalc.com/ham-radio-prep/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://chukcalc.com/ham-radio-prep/tools/"},{"@type":"ListItem","position":3,"name":"Antenna Length Calculator"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ham Radio Antenna Length Calculator","url":"https://chukcalc.com/ham-radio-prep/tools/antenna-length/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free Ham Radio antenna length calculator for half-wave dipole, EFHW, quarter-wave ground plane and J-Pole antennas, with General Class band presets.","provider":{"@type":"Organization","name":"Window Maker","url":"https://chukcalc.com/ham-radio-prep/"},"inLanguage":"en-US"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap topbar-in"><span class="topbar-tag">2027–2031 pool</span><a href="../../study-guide/">All 415 questions explained in plain English — <strong>Ham Radio General Class License Study Guide 2027–2031</strong> <span aria-hidden="true">→</span></a></div></div>
+<header class="site-header"><div class="wrap header-in"><a class="brand" href="../../"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#0F3327"/><rect x="8" y="8" width="24" height="24" rx="3" fill="none" stroke="#E9B949" stroke-width="2.6"/><path d="M20 11.5v17M11.5 20h17" stroke="#E9B949" stroke-width="1.8" opacity=".55"/><circle cx="20" cy="20" r="3.4" fill="#E9B949"/></svg><span class="brand-text"><span class="brand-name">Window Maker</span><span class="brand-sub">Ham Radio Prep</span></span></a><nav class="nav" aria-label="Main"><a href="../../">Home</a><a href="../../exam/">Practice Exam</a><a href="../../pool/">Question Pool</a><a href="../../tools/" class="active" aria-current="page">Tools</a><a href="../../what-changed/">What Changed</a><a href="../../diagrams/">Diagrams</a><a href="../../cheat-sheet/">Cheat Sheet</a><a href="../../study-guide/">Study Guide</a><a href="../../faq/">FAQ</a></nav></div></header>
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Tools</a></li><li aria-current="page">Antenna Length Calculator</li></ol></nav>
+
+<header class="page-head wrap">
+  <p class="eyebrow">Free tool · wire antennas · US General Class 2027–2031</p>
+  <h1>Ham Radio Antenna Length Calculator — Half-Wave Dipole, EFHW, Quarter-Wave &amp; J-Pole</h1>
+  <p class="lede">Enter a frequency in MHz and get the wire length for a half-wave dipole, an end-fed half-wave (EFHW), a quarter-wave ground-plane vertical or a J-pole — in feet, feet and inches, and metres. Presets cover every General Class HF band, and each result shows how much extra wire to allow before you trim.</p>
+  <ul class="facts-inline"><li><b>4</b> antenna types</li><li><b>12</b> General band presets</li><li><b>ft · in · m</b> units</li><li><b>0</b> accounts</li></ul>
+</header>
+
+<section class="wrap" id="calculator" aria-label="Antenna length calculator">
+  <div class="tool">
+    <div class="tool-head"><h2>Antenna length calculator</h2><span class="badge badge-soft">Runs in your browser</span></div>
+    <div class="tool-grid">
+      <div class="tool-form">
+        <div class="field-row">
+          <div class="field">
+            <label for="ant-freq">Frequency (MHz)</label>
+            <input id="ant-freq" type="number" inputmode="decimal" min="0.02" max="50000" step="any" value="14.175" aria-describedby="ant-freq-hint">
+            <span class="hint" id="ant-freq-hint">14.175 = 20 m CW/data · 14.250 = 20 m phone</span>
+          </div>
+          <div class="field">
+            <label for="ant-vf">Velocity factor (VF)</label>
+            <input id="ant-vf" type="number" inputmode="decimal" min="0.5" max="1" step="0.005" value="0.95">
+            <span class="hint">0.95 is the factor behind the classic 468 ÷ f dipole formula</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="ant-type">Antenna type</label>
+          <select id="ant-type">
+            <option value="dipole">Half-wave dipole (centre fed)</option>
+            <option value="efhw">EFHW — end-fed half-wave (49:1 transformer)</option>
+            <option value="gp">Quarter-wave ground plane / vertical</option>
+            <option value="jpole">J-Pole (3/4 λ radiator + 1/4 λ stub)</option>
+          </select>
+        </div>
+        <div class="field">
+          <span class="hint" id="preset-label">General Class band presets (MHz):</span>
+          <div class="preset-row" role="group" aria-labelledby="preset-label"><button type="button" class="preset" data-freq="1.9" aria-pressed="false" title="160 m · General phone (whole band)">160 m · 1.9</button><button type="button" class="preset" data-freq="3.9" aria-pressed="false" title="80 m · General phone 3.800–4.000">80 m · 3.9</button><button type="button" class="preset" data-freq="5.3555" aria-pressed="false" title="60 m · 60 m 5.3515–5.3665 segment">60 m · 5.3555</button><button type="button" class="preset" data-freq="7.225" aria-pressed="false" title="40 m · General phone 7.175–7.300">40 m · 7.225</button><button type="button" class="preset" data-freq="10.125" aria-pressed="false" title="30 m · 30 m CW / data only">30 m · 10.125</button><button type="button" class="preset" data-freq="14.25" aria-pressed="false" title="20 m · General phone 14.225–14.350">20 m · 14.25</button><button type="button" class="preset" data-freq="18.13" aria-pressed="false" title="17 m · 17 m phone 18.110–18.168">17 m · 18.13</button><button type="button" class="preset" data-freq="21.3" aria-pressed="false" title="15 m · General phone 21.275–21.450">15 m · 21.3</button><button type="button" class="preset" data-freq="24.95" aria-pressed="false" title="12 m · 12 m phone 24.930–24.990">12 m · 24.95</button><button type="button" class="preset" data-freq="28.5" aria-pressed="false" title="10 m · 10 m phone 28.300–29.700">10 m · 28.5</button><button type="button" class="preset" data-freq="50.15" aria-pressed="false" title="6 m · 6 m SSB calling 50.125">6 m · 50.15</button><button type="button" class="preset" data-freq="146.52" aria-pressed="false" title="2 m · 2 m FM simplex calling">2 m · 146.52</button></div>
+        </div>
+      </div>
+      <div class="res-panel" aria-live="polite">
+        <h3>Result</h3>
+        <p id="ant-error" class="err-msg" role="alert" hidden></p>
+        <div id="ant-results"></div>
+        <div id="ant-harmonics"></div>
+      </div>
+    </div>
+    <p class="tiny" style="margin:12px 0 0">Formulas: λ (ft) = 984 ÷ f(MHz) · half-wave = 468 ÷ f at VF 0.95 · quarter-wave = 234 ÷ f at VF 0.95. A wire antenna formula is a starting point — always cut long and trim.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:26px">
+  <div class="wrap prose">
+    <h2>How the antenna length calculator works</h2>
+    <p>Every wire antenna is sized as a fraction of the signal's wavelength. A full wavelength in free space is</p>
+    <p><strong>λ (feet) = 984 ÷ f (MHz)</strong> &nbsp;— because 300,000,000 m/s ÷ 0.3048 m/ft ≈ 984 million ft·MHz.</p>
+    <p>From there the three practical lengths follow, each scaled by the <strong>velocity factor</strong> (VF) that accounts for the wire's surroundings:</p>
+    <ul class="check-list">
+      <li><strong>Half-wave dipole / EFHW wire:</strong> 492 ÷ f × VF feet. At VF 0.95 this is the familiar <strong>468 ÷ f</strong> feet (143 ÷ f metres).</li>
+      <li><strong>Quarter-wave vertical / ground-plane radiator / J-pole stub:</strong> 246 ÷ f × VF feet → <strong>234 ÷ f</strong> feet at VF 0.95 (71.3 ÷ f metres).</li>
+      <li><strong>J-pole radiator (3/4 λ):</strong> 738 ÷ f × VF feet → <strong>702 ÷ f</strong> feet at VF 0.95.</li>
+    </ul>
+    <p>Why not simply 492 ÷ f? A real wire is not a theoretical dipole in empty space: radio frequency current travels slightly slower on a wire than in free space (about 0.95 of <em>c</em>), the ends have capacitance (“end effect”), and insulation, wire thickness and height above ground all shift the resonant point. The 468 constant folds those effects into one number. That is why the calculator treats 0.95 as the reference VF and scales every length by VF ÷ 0.95 if you change it.</p>
+
+    <h3>Worked examples at the default VF 0.95</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th class="num">Frequency (MHz)</th><th>Band</th><th class="num">½-wave dipole (total)</th><th class="num">Each leg</th><th class="num">¼-wave vertical</th></tr></thead>
+        <tbody><tr><td class="num"><strong>1.900</strong></td><td>160 m</td><td class="num">246.32 ft · 75.08 m</td><td class="num">123.16 ft · 37.54 m</td><td class="num">123.16 ft · 37.54 m</td></tr><tr><td class="num"><strong>3.900</strong></td><td>80 m</td><td class="num">120.00 ft · 36.58 m</td><td class="num">60.00 ft · 18.29 m</td><td class="num">60.00 ft · 18.29 m</td></tr><tr><td class="num"><strong>5.356</strong></td><td>60 m</td><td class="num">87.39 ft · 26.64 m</td><td class="num">43.69 ft · 13.32 m</td><td class="num">43.69 ft · 13.32 m</td></tr><tr><td class="num"><strong>7.225</strong></td><td>40 m</td><td class="num">64.78 ft · 19.74 m</td><td class="num">32.39 ft · 9.87 m</td><td class="num">32.39 ft · 9.87 m</td></tr><tr><td class="num"><strong>10.125</strong></td><td>30 m</td><td class="num">46.22 ft · 14.09 m</td><td class="num">23.11 ft · 7.04 m</td><td class="num">23.11 ft · 7.04 m</td></tr><tr><td class="num"><strong>14.250</strong></td><td>20 m</td><td class="num">32.84 ft · 10.01 m</td><td class="num">16.42 ft · 5.01 m</td><td class="num">16.42 ft · 5.01 m</td></tr><tr><td class="num"><strong>18.130</strong></td><td>17 m</td><td class="num">25.81 ft · 7.87 m</td><td class="num">12.91 ft · 3.93 m</td><td class="num">12.91 ft · 3.93 m</td></tr><tr><td class="num"><strong>21.300</strong></td><td>15 m</td><td class="num">21.97 ft · 6.70 m</td><td class="num">10.99 ft · 3.35 m</td><td class="num">10.99 ft · 3.35 m</td></tr><tr><td class="num"><strong>24.950</strong></td><td>12 m</td><td class="num">18.76 ft · 5.72 m</td><td class="num">9.38 ft · 2.86 m</td><td class="num">9.38 ft · 2.86 m</td></tr><tr><td class="num"><strong>28.500</strong></td><td>10 m</td><td class="num">16.42 ft · 5.01 m</td><td class="num">8.21 ft · 2.50 m</td><td class="num">8.21 ft · 2.50 m</td></tr><tr><td class="num"><strong>50.150</strong></td><td>6 m</td><td class="num">9.33 ft · 2.84 m</td><td class="num">4.67 ft · 1.42 m</td><td class="num">4.67 ft · 1.42 m</td></tr><tr><td class="num"><strong>146.520</strong></td><td>2 m</td><td class="num">3.19 ft · 0.97 m</td><td class="num">1.60 ft · 0.49 m</td><td class="num">1.60 ft · 0.49 m</td></tr></tbody>
+      </table>
+    </div>
+    <p class="tiny">The 14.250 MHz row (32.84 ft total, 16.42 ft per leg) is the basis of General pool question G9B10, “What is the approximate length for a 1/2 wave dipole antenna cut for 14.250 MHz?” — answer: 33 feet. The 28.500 MHz row (8.21 ft) is G9B12, a quarter-wave monopole for 28.5 MHz — answer: 8 feet.</p>
+
+    <h2>What each antenna type assumes</h2>
+    <h3>1 · Half-wave dipole</h3>
+    <p>A centre-fed half-wave dipole has two equal legs. In free space its feed-point impedance is about 73 Ω; hung between a quarter and a half wavelength above ground it typically falls between roughly 30 Ω and 70 Ω, which is why a 50 Ω coax feed usually needs no transformer. On the exam, G9B04 describes its free-space radiation pattern in a plane containing the conductor as a figure eight at right angles to the antenna — maximum broadside, nulls off the ends; G9B07 notes that the feed-point impedance drops steadily as a horizontal dipole is lowered toward 1/4 λ, and G9B08 notes that moving the feed point from the centre toward the ends raises the impedance. Legs do not have to be straight — the ends can be bent down (an inverted V, G9D12) or routed around obstacles as long as they stay clear of metal and ground.</p>
+    <h3>2 · EFHW — end-fed half-wave</h3>
+    <p>An EFHW is simply one half-wave wire fed at one end through a broadband transformer — usually <strong>49:1</strong> (sometimes 64:1) — that steps the very high feed-point impedance back down toward 50 Ω. The wire length is the same half-wave length as the dipole above. Add a short <strong>counterpoise</strong> wire (the calculator suggests 0.05 λ as a starting point) and a common-mode choke on the feed line. Because a half-wave wire also resonates near whole-number multiples of its fundamental, one 40 m EFHW wire is the well-known 40 → 20 → 15 → 10 m antenna (2nd, 3rd and 4th harmonics); expect to touch up the harmonics with an antenna tuner.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Harmonic of a 7.150 MHz EFHW</th><th class="num">Frequency</th><th>Band it falls in</th></tr></thead>
+        <tbody><tr><td>2. harmonic</td><td class="num">14.300 MHz</td><td>band: 20 meters</td></tr><tr><td>3. harmonic</td><td class="num">21.450 MHz</td><td>band: 15 meters</td></tr><tr><td>4. harmonic</td><td class="num">28.600 MHz</td><td>band: 10 meters</td></tr><tr><td>5. harmonic</td><td class="num">35.750 MHz</td><td>not in an amateur band</td></tr></tbody>
+      </table>
+    </div>
+    <p class="tiny">Harmonic frequencies scale exactly with the fundamental. Real harmonic resonances sit slightly low (the wire is electrically longer at higher frequencies), so trim the fundamental to the lowest band you care about first.</p>
+    <h3>3 · Quarter-wave ground plane / vertical</h3>
+    <p>The radiator is a quarter wavelength tall and the radials form the “ground plane” counterpoise. Three or four radials cut about 5 % longer than the radiator is a common starting point; sloping them downward at roughly 45° raises the feed-point impedance from about 20–35 Ω toward 50 Ω, which is what G9B02 asks about. The radiation pattern is omnidirectional in azimuth (G9B03). A ground-mounted vertical needs many more buried radials than an elevated ground plane.</p>
+    <h3>4 · J-Pole</h3>
+    <p>A classic J-pole is a three-quarter-wave radiator running alongside a quarter-wave matching stub, joined at the bottom with a narrow gap between the two elements. The long element sets resonance; the short stub and the gap set the impedance match, with the feed line connected across the gap near the bottom. The spacing is not critical for resonance (typically 1.5–4 cm or about 3/4 inch) but affects the match — so trim the <em>short</em> element for the best SWR at the frequency you want. Because the elements connect to the feed point at DC, a J-pole is grounded against static build-up, which is one reason it is popular for outdoor VHF and UHF antennas.</p>
+
+    <h2>Cut long, then trim — the practical procedure</h2>
+    <ol>
+      <li><strong>Cut 3 % longer than calculated.</strong> The calculator prints this “start here” length for every type (the trim margin is configurable in the data: 3 %).</li>
+      <li><strong>Install the antenna at its final height and orientation first.</strong> Nearby metal, roofs, trees and the ground shift resonance more than most builders expect.</li>
+      <li><strong>Measure with an SWR meter or antenna analyser</strong> (a NanoVNA works well) at the target frequency, connected through a known-good jumper.</li>
+      <li><strong>Apply the 1 % rule.</strong> A 1 % change in length moves the resonant frequency by about 1 % in the opposite direction: if the antenna is resonant 1 % too high, lengthen it by 1 %; if 1 % too low, shorten it by 1 %.</li>
+      <li><strong>Fold the loose end back on itself</strong> instead of cutting, test again, and only cut once the resonance is right. Trim in small steps of 0.5–1 %.</li>
+      <li><strong>Do not coil excess wire at the tip</strong> — it adds inductance. Finish with a comfortable soldered or clamped joint and weatherproofing.</li>
+    </ol>
+    <p>After trimming, check the mismatch in the <a href="../swr-coax/">SWR &amp; coax loss calculator</a> to see what the remaining SWR costs in delivered power, and use the <a href="../band-plan/">band plan lookup</a> to confirm which frequencies you may use on the band you cut for.</p>
+
+    <h3>Velocity factor quick guide</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Element</th><th>Typical VF</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Bare wire (the 468 ÷ f default)</td><td class="num">0.95</td><td>Reference value used by the calculator</td></tr>
+          <tr><td>Insulated wire</td><td class="num">0.93–0.95</td><td>Plastic insulation slows the wave slightly; trim as usual</td></tr>
+          <tr><td>Foam-dielectric coax used as J-pole elements</td><td class="num">0.80–0.86</td><td>Use the cable's published VF: RG-8X ≈ 0.78–0.82, LMR-400 ≈ 0.86</td></tr>
+          <tr><td>Copper pipe or tubing</td><td class="num">0.95–0.97</td><td>Larger diameter trims the length a little</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Antenna length FAQ</h2>
+    <div class="faq-item"><h2>What is the formula for a half-wave dipole antenna?</h2><p><strong>Length (ft) = 468 ÷ f (MHz)</strong>, or 143 ÷ f in metres. That is 492 ÷ f × 0.95, which is why the calculator's default velocity factor is 0.95.</p></div>
+    <div class="faq-item"><h2>How long is a dipole for 14.250 MHz?</h2><p>468 ÷ 14.25 = <strong>32.84 ft (32 ft 10 in) total</strong>, or 16.42 ft per leg — approximately 33 feet, the answer to General pool question G9B10. Cut legs of 16.9 ft (3 % long) and trim to resonance.</p></div>
+    <div class="faq-item"><h2>How long is a quarter-wave vertical for 28.5 MHz?</h2><p>234 ÷ 28.5 = <strong>8.21 ft (8 ft 3 in)</strong> — approximately 8 feet, the answer to question G9B12.</p></div>
+    <div class="faq-item"><h2>Why is my antenna resonant at the wrong frequency?</h2><p>Common causes are height above ground, nearby metal or roof materials, wire insulation, a feed line running alongside the element, and bends in the wire. Measure at the final location, apply the 1 % rule and trim — never judge a wire antenna while it is on the bench.</p></div>
+    <div class="faq-item"><h2>What is an EFHW, and which bands does it cover?</h2><p>An end-fed half-wave is one half-wave wire fed through a 49:1 transformer. A 40 m EFHW also resonates on 20 m, 15 m and 10 m (2nd, 3rd and 4th harmonics). Add a short counterpoise and a common-mode choke; tune the harmonics with a tuner.</p></div>
+    <div class="faq-item"><h2>Does this calculator work for 6 m and 2 m antennas?</h2><p>Yes. Enter 50.150 for the 6 m calling area or 146.520 for 2 m FM simplex, choose the antenna type, and the formulas return lengths in feet and metres just as they do on HF.</p></div>
+
+    <h2>Related Ham Radio General pool questions (G5 &amp; G9)</h2>
+    <p>These official 2027–2031 General Class questions test the antenna facts this calculator is built on. Each link opens the question with its answer and rule reference.</p>
+    <ul class="qref-list"><li><a href="../../pool/g9/#G9B10"><strong>G9B10</strong></a> — What is the approximate length for a 1/2 wave dipole antenna cut for 14.250 MHz? <span class="tiny">(answer: D)</span></li><li><a href="../../pool/g9/#G9B11"><strong>G9B11</strong></a> — What is the approximate length for a 1/2 wave dipole antenna cut for 3.550 MHz? <span class="tiny">(answer: C)</span></li><li><a href="../../pool/g9/#G9B12"><strong>G9B12</strong></a> — What is the approximate length for a 1/4 wave monopole antenna cut for 28.5 MHz? <span class="tiny">(answer: A)</span></li><li><a href="../../pool/g9/#G9B04"><strong>G9B04</strong></a> — What is the radiation pattern of a linear half-wave dipole antenna in free space in a plane containing the conductor? <span class="tiny">(answer: A)</span></li><li><a href="../../pool/g9/#G9B07"><strong>G9B07</strong></a> — How does the feed-point impedance of a horizontal 1/2 wave dipole change as its height is reduced from approximately 1/4 wavelength to 1/10 wavelength above ground level? <span class="tiny">(answer: B)</span></li><li><a href="../../pool/g9/#G9B08"><strong>G9B08</strong></a> — How does the feed-point impedance of a 1/2 wave dipole change as the feed point is moved from the center toward the ends? <span class="tiny">(answer: A)</span></li><li><a href="../../pool/g9/#G9B02"><strong>G9B02</strong></a> — Which of the following is a common way to adjust the feed-point impedance of an elevated quarter-wave ground-plane vertical antenna to approximately 50 ohms? <span class="tiny">(answer: B)</span></li><li><a href="../../pool/g9/#G9B03"><strong>G9B03</strong></a> — Which of the following best describes the radiation pattern of a quarter-wave ground-plane vertical antenna? <span class="tiny">(answer: D)</span></li><li><a href="../../pool/g9/#G9B01"><strong>G9B01</strong></a> — What may occur if a random-wire HF antenna is directly connected to a transmitter? <span class="tiny">(answer: B)</span></li><li><a href="../../pool/g9/#G9D12"><strong>G9D12</strong></a> — What is the common name of a dipole with a single central support? <span class="tiny">(answer: A)</span></li><li><a href="../../pool/g9/#G9C02"><strong>G9C02</strong></a> — What is the approximate overall length of the driven element of a Yagi antenna? <span class="tiny">(answer: B)</span></li><li><a href="../../pool/g5/#G5A10"><strong>G5A10</strong></a> — Which of the following can be used for impedance matching at radio frequencies? <span class="tiny">(answer: D)</span></li></ul>
+
+    <h2>Sources and method</h2>
+    <ul>
+      <li>Practical wire-antenna formulas 468 ÷ f ft (half wave) and 234 ÷ f ft (quarter wave) at VF 0.95 — the standard ARRL-style approximations derived from 492 ÷ f and 246 ÷ f.</li>
+      <li>Band edges and General Class frequencies: eCFR 47 CFR §97.301(d) (ITU Region 2), §97.305(c) and §97.313 — checked 2026-12-29. <a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-B/section-97.301" target="_blank" rel="noopener">eCFR §97.301</a>.</li>
+      <li>Question wording and answers: NCVEC 2027–2031 General Class question pool (public domain).</li>
+    </ul>
+    <div class="notice"><strong>Independent tool</strong><span>Wire lengths are approximations that assume a straight, isolated wire in the clear. Every antenna must be trimmed in place.Not affiliated with ARRL, NCVEC, or FCC. Reference only — not legal authorization. FCC rule text checked 2026-12-29 against eCFR 47 CFR Part 97 (title 47 current as of 12/23/2026).</span></div>
+
+    <h2>Next steps</h2>
+    <p><a href="../swr-coax/">Check the SWR &amp; coax loss →</a> · <a href="../band-plan/">Look up a frequency in the US band plan →</a> · <a href="../../pool/g9/">All G9 antennas &amp; feed lines questions →</a> · <a href="../../cheat-sheet/">Exam-day cheat sheet (formula sheet &amp; band chart) →</a> · <a href="../../exam/">Take the 35-question practice exam →</a></p>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="card cta-card" style="padding:28px 30px">
+      <div class="grid grid-2" style="align-items:center">
+        <div>
+          <p class="eyebrow" style="color:var(--green-600)">The complete study guide</p>
+          <h2 style="margin-bottom:.4rem">Ham Radio General Class License Study Guide 2027–2031</h2>
+          <p style="color:var(--muted);margin-bottom:.5rem">All 415 Official Exam Questions with Answers, Plain-English Explanations, and 3 Full-Length Practice Tests</p>
+          <p class="tiny" style="margin-bottom:.8rem">281 pages · 10 subelement overviews · both official diagrams · 3 full-length practice tests · 130-term glossary · &lt;span class=&quot;badge badge-green&quot;&gt;Available on Amazon&lt;/span&gt;</p>
+          <div class="cta-row"><a class="btn btn-primary btn-small" href="https://www.amazon.com/dp/B0HY75RRVT" target="_blank" rel="noopener">Kindle · $12.99</a><a class="btn btn-ghost btn-small" href="https://www.amazon.com/dp/B0HY7BZCNP" target="_blank" rel="noopener">Paperback · $17.99</a><a class="btn btn-ghost btn-small" href="../../study-guide/">See inside the book →</a></div>
+          
+        </div>
+        <div>
+          <p class="eyebrow" style="color:var(--green-600)">Quick review</p>
+          <h3 style="margin-bottom:.3rem">Ham Radio General 2027–2031 Exam-Day Cram Sheet — $4.99</h3>
+          <p style="color:var(--muted);font-size:.92rem">2-page printable PDF — General band chart, formulas, units, phonetic alphabet, Q signals and the numbers to memorize</p>
+          <div class="cta-row"><a class="btn btn-primary btn-small" href="https://clipster32.gumroad.com/l/ham-radio-general-2027-2031-cram-sheet" target="_blank" rel="noopener">Get the cheat sheet — $4.99 on Gumroad</a><a class="btn btn-ghost btn-small" href="../../cheat-sheet/">What's inside →</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-brand"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#0F3327"/><rect x="8" y="8" width="24" height="24" rx="3" fill="none" stroke="#E9B949" stroke-width="2.6"/><path d="M20 11.5v17M11.5 20h17" stroke="#E9B949" stroke-width="1.8" opacity=".55"/><circle cx="20" cy="20" r="3.4" fill="#E9B949"/></svg><span>Window Maker</span></div>
+      <p class="footer-about">Free practice tests and study tools for the FCC General Class (Element 3) amateur radio exam, built on the public-domain NCVEC 2027–2031 question pool.</p>
+    </div>
+    <div>
+      <h2>Practice</h2>
+      <ul>
+        <li><a href="../../exam/">Practice exam</a></li>
+        <li><a href="../../pool/">Question pool (415)</a></li>
+        <li><a href="../../what-changed/">What changed for 2027–2031</a></li>
+        <li><a href="../../diagrams/">Diagrams G5-1 &amp; G7-1</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Tools</h2>
+      <ul>
+        <li><a href="../../tools/">All Ham Radio tools</a></li>
+        <li><a href="../../tools/antenna-length/">Antenna length calculator</a></li>
+        <li><a href="../../tools/swr-coax/">SWR &amp; coax loss calculator</a></li>
+        <li><a href="../../tools/band-plan/">Band plan lookup</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Books &amp; sheet</h2>
+      <ul>
+        <li><a href="../../study-guide/">General Class study guide</a></li>
+        <li><a href="../../cheat-sheet/">Exam-day cheat sheet</a></li>
+        <li><a href="https://www.amazon.com/dp/B0HY75RRVT" target="_blank" rel="noopener">General guide on Amazon</a></li>
+        <li><a href="https://www.amazon.com/dp/B0HY7PQMKZ" target="_blank" rel="noopener">Technician guide on Amazon</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Site</h2>
+      <ul>
+        <li><a href="../../faq/">FAQ</a></li>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../privacy/">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>Not affiliated with ARRL, NCVEC, or FCC. Practice questions are derived from the public-domain NCVEC 2027–2031 General Class question pool. Question pool: NCVEC Public Release, December 24, 2026 · Effective July 1, 2027 – June 30, 2031 (415 questions, 35 exam groups).</p>
+    <p>© 2026 Window Maker. Free study tool — no account required.</p>
+  </div>
+</footer>
+
+<script id="antenna-data" type="application/json">{"cfg":{"lambdaFt":984.0,"halfFactor":468.0,"quarterFactor":234.0,"vfReference":0.95,"vfDefault":0.95,"trimMargin":0.03,"counterpoiseFraction":0.05,"presets":[{"band":"160 m","freq":1.9,"note":"General phone (whole band)"},{"band":"80 m","freq":3.9,"note":"General phone 3.800–4.000"},{"band":"60 m","freq":5.3555,"note":"60 m 5.3515–5.3665 segment"},{"band":"40 m","freq":7.225,"note":"General phone 7.175–7.300"},{"band":"30 m","freq":10.125,"note":"30 m CW / data only"},{"band":"20 m","freq":14.25,"note":"General phone 14.225–14.350"},{"band":"17 m","freq":18.13,"note":"17 m phone 18.110–18.168"},{"band":"15 m","freq":21.3,"note":"General phone 21.275–21.450"},{"band":"12 m","freq":24.95,"note":"12 m phone 24.930–24.990"},{"band":"10 m","freq":28.5,"note":"10 m phone 28.300–29.700"},{"band":"6 m","freq":50.15,"note":"6 m SSB calling 50.125"},{"band":"2 m","freq":146.52,"note":"2 m FM simplex calling"}],"examples":[1.9,3.9,5.3555,7.225,10.125,14.25,18.13,21.3,24.95,28.5,50.15,146.52]},"bands":[["160 m",1.8,2.0],["80 m",3.5,4.0],["60 m",5.3305,5.4064],["40 m",7.0,7.3],["30 m",10.1,10.15],["20 m",14.0,14.35],["17 m",18.068,18.168],["15 m",21.0,21.45],["12 m",24.89,24.99],["10 m",28.0,29.7],["6 m",50.0,54.0],["2 m",144.0,148.0],["1.25 m",219.0,225.0],["70 cm",420.0,450.0]]}</script>
+<script src="../../assets/js/tool-antenna.js" defer></script>
+</body>
+</html>

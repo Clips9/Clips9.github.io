@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ham Radio Antenna SWR Calculator &amp; Coax Cable Loss Calculator</title>
+<meta name="description" content="Free Ham Radio SWR calculator and coax cable loss calculator: SWR, return loss, reflected power, mismatch loss for RG-58, RG-8X, RG-213, LMR-240 and LMR-400.">
+<link rel="canonical" href="https://chukcalc.com/ham-radio-prep/tools/swr-coax/">
+<meta name="theme-color" content="#0F3327">
+
+
+<meta property="og:site_name" content="Window Maker Ham Radio Prep">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ham Radio Antenna SWR Calculator &amp; Coax Cable Loss Calculator">
+<meta property="og:description" content="Free Ham Radio SWR calculator and coax cable loss calculator: SWR, return loss, reflected power, mismatch loss for RG-58, RG-8X, RG-213, LMR-240 and LMR-400.">
+<meta property="og:url" content="https://chukcalc.com/ham-radio-prep/tools/swr-coax/">
+<meta property="og:image" content="https://chukcalc.com/ham-radio-prep/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ham Radio Antenna SWR Calculator &amp; Coax Cable Loss Calculator">
+<meta name="twitter:description" content="Free Ham Radio SWR calculator and coax cable loss calculator: SWR, return loss, reflected power, mismatch loss for RG-58, RG-8X, RG-213, LMR-240 and LMR-400.">
+<meta name="twitter:image" content="https://chukcalc.com/ham-radio-prep/assets/img/og-default.png">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/site.js" defer></script>
+<script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chukcalc.com/ham-radio-prep/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://chukcalc.com/ham-radio-prep/tools/"},{"@type":"ListItem","position":3,"name":"SWR & Coax Loss Calculator"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Ham Radio Antenna SWR Calculator and Coax Cable Loss Calculator","url":"https://chukcalc.com/ham-radio-prep/tools/swr-coax/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free Ham Radio SWR calculator (SWR, return loss, reflected power, mismatch loss) and coax cable loss calculator using datasheet attenuation for RG-58, RG-8X, RG-213, LMR-240 and LMR-400.","provider":{"@type":"Organization","name":"Window Maker","url":"https://chukcalc.com/ham-radio-prep/"},"inLanguage":"en-US"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap topbar-in"><span class="topbar-tag">2027–2031 pool</span><a href="../../study-guide/">All 415 questions explained in plain English — <strong>Ham Radio General Class License Study Guide 2027–2031</strong> <span aria-hidden="true">→</span></a></div></div>
+<header class="site-header"><div class="wrap header-in"><a class="brand" href="../../"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#0F3327"/><rect x="8" y="8" width="24" height="24" rx="3" fill="none" stroke="#E9B949" stroke-width="2.6"/><path d="M20 11.5v17M11.5 20h17" stroke="#E9B949" stroke-width="1.8" opacity=".55"/><circle cx="20" cy="20" r="3.4" fill="#E9B949"/></svg><span class="brand-text"><span class="brand-name">Window Maker</span><span class="brand-sub">Ham Radio Prep</span></span></a><nav class="nav" aria-label="Main"><a href="../../">Home</a><a href="../../exam/">Practice Exam</a><a href="../../pool/">Question Pool</a><a href="../../tools/" class="active" aria-current="page">Tools</a><a href="../../what-changed/">What Changed</a><a href="../../diagrams/">Diagrams</a><a href="../../cheat-sheet/">Cheat Sheet</a><a href="../../study-guide/">Study Guide</a><a href="../../faq/">FAQ</a></nav></div></header>
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Tools</a></li><li aria-current="page">SWR &amp; Coax Loss Calculator</li></ol></nav>
+
+<header class="page-head wrap">
+  <p class="eyebrow">Free tool · SWR, feed line loss · US General Class 2027–2031</p>
+  <h1>Ham Radio Antenna SWR Calculator &amp; Coax Cable Loss Calculator</h1>
+  <p class="lede">Convert between forward and reflected power, SWR, return loss, reflection coefficient, reflected power and mismatch loss — then find out what a run of RG-58, RG-8X, RG-213, LMR-240 or LMR-400 does at your frequency, including the SWR your meter sees after the cable has hidden part of the mismatch.</p>
+  <ul class="facts-inline"><li><b>3</b> SWR inputs</li><li><b>5</b> coax cables</li><li><b>datasheet</b> attenuation</li><li><b>0</b> accounts</li></ul>
+</header>
+
+<section class="wrap" id="swr-calc" aria-label="SWR calculator">
+  <div class="tool">
+    <div class="tool-head"><h2>1 · SWR, return loss &amp; reflected power calculator</h2><span class="badge badge-soft">Runs in your browser</span></div>
+    <div class="tool-grid">
+      <div class="tool-form">
+        <div class="field">
+          <label for="swr-mode">Calculate from</label>
+          <select id="swr-mode">
+            <option value="swr">SWR (for example 2.0 : 1)</option>
+            <option value="fwd-ref">Forward and reflected power (watts)</option>
+            <option value="rl">Return loss (dB)</option>
+          </select>
+        </div>
+        <div class="field" data-mode-field="swr">
+          <label for="swr-swr">SWR</label>
+          <input id="swr-swr" type="number" inputmode="decimal" min="1" max="1000" step="0.01" value="2.0">
+          <span class="hint">1.0 = perfect match · 1.5 = good · 3.0 = usable with a tuner</span>
+        </div>
+        <div class="field-row" data-mode-field="fwd-ref" hidden>
+          <div class="field"><label for="swr-fwd">Forward power (W)</label><input id="swr-fwd" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+          <div class="field"><label for="swr-ref">Reflected power (W)</label><input id="swr-ref" type="number" inputmode="decimal" min="0" step="any" value="11.1"></div>
+        </div>
+        <div class="field" data-mode-field="rl" hidden>
+          <label for="swr-rl">Return loss (dB)</label>
+          <input id="swr-rl" type="number" inputmode="decimal" min="0" step="0.1" value="9.54">
+          <span class="hint">Higher is better: 10 dB ≈ SWR 1.9 · 20 dB ≈ SWR 1.22</span>
+        </div>
+      </div>
+      <div class="res-panel" aria-live="polite">
+        <h3>Result</h3>
+        <p id="swr-error" class="err-msg" role="alert" hidden></p>
+        <div id="swr-results"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="coax-calc" aria-label="Coax cable loss calculator">
+  <div class="tool">
+    <div class="tool-head"><h2>2 · Coax cable loss calculator</h2><span class="badge badge-soft">Datasheet-based estimate</span></div>
+    <div class="tool-grid">
+      <div class="tool-form">
+        <div class="field">
+          <label for="coax-cable">Cable</label>
+          <select id="coax-cable">
+            <option value="rg58">RG-58C/U — 0.195 in, VF 0.66</option>
+            <option value="rg8x" selected>RG-8X — 0.242 in, VF 0.78</option>
+            <option value="rg213">RG-213/U — 0.405 in, VF 0.66</option>
+            <option value="lmr240">LMR-240 — 0.240 in, VF 0.83</option>
+            <option value="lmr400">LMR-400 — 0.405 in, VF 0.86</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="coax-len">Cable length (one way)</label><input id="coax-len" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+          <div class="field"><label for="coax-unit">Length unit</label><select id="coax-unit"><option value="ft">feet</option><option value="m">metres</option></select></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="coax-freq">Frequency (MHz)</label><input id="coax-freq" type="number" inputmode="decimal" min="0.02" step="any" value="14.175"></div>
+          <div class="field"><label for="coax-swr">SWR at the antenna</label><input id="coax-swr" type="number" inputmode="decimal" min="1" max="1000" step="0.1" value="2.0"><span class="hint">1.0 = perfectly matched antenna</span></div>
+        </div>
+      </div>
+      <div class="res-panel" aria-live="polite">
+        <h3>Result</h3>
+        <p id="coax-error" class="err-msg" role="alert" hidden></p>
+        <div id="coax-results"></div>
+        <p id="coax-range-note" class="tiny" hidden></p>
+      </div>
+    </div>
+    <p class="tiny" id="coax-source" style="margin:12px 0 0"></p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:26px">
+  <div class="wrap prose">
+    <h2>What SWR, return loss and reflected power mean</h2>
+    <p>When the impedance of the antenna does not match the characteristic impedance of the feed line, part of the forward wave is reflected back toward the transmitter. The size of that reflection is the <strong>reflection coefficient Γ</strong> (gamma): 0 for a perfect match, 0.333 for a 2 : 1 SWR, 0.5 for 3 : 1, and approaching 1 as the mismatch grows.</p>
+    <ul class="check-list">
+      <li><strong>SWR (VSWR)</strong> = (1 + |Γ|) ÷ (1 − |Γ|) — a voltage ratio; 1.0 : 1 is a perfect match.</li>
+      <li><strong>Return loss (dB)</strong> = −20 log₁₀ |Γ| — how many dB below the forward wave the reflected wave is. Higher is better.</li>
+      <li><strong>Reflected power</strong> = |Γ|² × 100 % of the forward power.</li>
+      <li><strong>Mismatch loss (dB)</strong> = −10 log₁₀ (1 − |Γ|²) — the extra loss the mismatch itself adds. At 2 : 1 it is only 0.51 dB (11.1 %).</li>
+    </ul>
+    <p>To get the reflection coefficient from forward and reflected power, <strong>|Γ| = √(P<sub>reflected</sub> ÷ P<sub>forward</sub>)</strong>. The calculator's three input modes all reduce to Γ and then derive every other number, so they always agree with each other.</p>
+
+    <h3>SWR conversion table</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th class="num">SWR</th><th class="num">|Γ|</th><th class="num">Return loss (dB)</th><th class="num">Reflected</th><th class="num">Mismatch loss (dB)</th><th class="num">Delivered to a matched load</th></tr></thead>
+        <tbody><tr><td class="num"><strong>1.0 : 1</strong></td><td class="num">0.000</td><td class="num">∞</td><td class="num">0.0 %</td><td class="num">0.00</td><td class="num">100.0 %</td></tr><tr><td class="num"><strong>1.1 : 1</strong></td><td class="num">0.048</td><td class="num">26.44</td><td class="num">0.2 %</td><td class="num">0.01</td><td class="num">99.8 %</td></tr><tr><td class="num"><strong>1.2 : 1</strong></td><td class="num">0.091</td><td class="num">20.83</td><td class="num">0.8 %</td><td class="num">0.04</td><td class="num">99.2 %</td></tr><tr><td class="num"><strong>1.5 : 1</strong></td><td class="num">0.200</td><td class="num">13.98</td><td class="num">4.0 %</td><td class="num">0.18</td><td class="num">96.0 %</td></tr><tr><td class="num"><strong>1.8 : 1</strong></td><td class="num">0.286</td><td class="num">10.88</td><td class="num">8.2 %</td><td class="num">0.37</td><td class="num">91.8 %</td></tr><tr><td class="num"><strong>2.0 : 1</strong></td><td class="num">0.333</td><td class="num">9.54</td><td class="num">11.1 %</td><td class="num">0.51</td><td class="num">88.9 %</td></tr><tr><td class="num"><strong>2.5 : 1</strong></td><td class="num">0.429</td><td class="num">7.36</td><td class="num">18.4 %</td><td class="num">0.88</td><td class="num">81.6 %</td></tr><tr><td class="num"><strong>3.0 : 1</strong></td><td class="num">0.500</td><td class="num">6.02</td><td class="num">25.0 %</td><td class="num">1.25</td><td class="num">75.0 %</td></tr><tr><td class="num"><strong>4.0 : 1</strong></td><td class="num">0.600</td><td class="num">4.44</td><td class="num">36.0 %</td><td class="num">1.94</td><td class="num">64.0 %</td></tr><tr><td class="num"><strong>5.0 : 1</strong></td><td class="num">0.667</td><td class="num">3.52</td><td class="num">44.4 %</td><td class="num">2.55</td><td class="num">55.6 %</td></tr><tr><td class="num"><strong>10.0 : 1</strong></td><td class="num">0.818</td><td class="num">1.74</td><td class="num">66.9 %</td><td class="num">4.81</td><td class="num">33.1 %</td></tr><tr><td class="num"><strong>20.0 : 1</strong></td><td class="num">0.905</td><td class="num">0.87</td><td class="num">81.9 %</td><td class="num">7.41</td><td class="num">18.1 %</td></tr></tbody>
+      </table>
+    </div>
+    <p class="tiny">Reflected power is not “lost” in heat at the antenna — it travels back toward the transmitter, where a modern solid-state rig or an antenna tuner re-reflects it forward again. What the table calls mismatch loss is the fraction that never reaches a matched load on the first pass. The pool tests the dB side of this in G5B10: a 1 dB loss is 20.6 % of the power.</p>
+
+    <h2>Why a low SWR at the radio does not prove a good antenna</h2>
+    <p>Coax attenuates the reflected wave just as it attenuates the forward wave — and it does so going both ways. By the time the reflection gets back to the radio, it is much smaller than it was at the antenna, so the SWR meter at the transmitter reads a lower number than the antenna's true SWR. General pool questions G9A11 (“higher loss causes the SWR measured at the input to appear lower”) and G9A02 (“high SWR increases loss in a lossy transmission line”) describe the same effect from the two directions.</p>
+    <p><strong>Worked example.</strong> Take a 3 : 1 mismatch at the antenna and feed it with 100 ft of RG-58 on 20 m (14.175 MHz). The datasheet attenuation at 14.175 MHz is 1.69 dB per 100 ft. With the mismatch, the total one-way loss becomes 2.40 dB and the SWR at the radio drops from 3.00 : 1 to <strong>2.03 : 1</strong>. On 10 m (28.5 MHz) the same 100 ft of RG-58 has 2.45 dB of matched loss, which pulls a 3 : 1 antenna down to <strong>1.80 : 1</strong> at the radio while the real total loss rises to 3.33 dB. The “better” SWR reading is the cable burning your power.</p>
+
+    <h2>Coax cable loss — what the datasheet numbers mean</h2>
+    <p>Coax attenuation is published in <strong>dB per 100 feet</strong> (G9A06) and it <strong>increases with frequency</strong> (G9A05). The tables below are nominal matched-line values (VSWR 1.0, +25 °C) from the manufacturer datasheets; the calculator interpolates them and adds the extra loss caused by an antenna mismatch. Units are dB per 100 ft.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Frequency</th><th class="num">RG-58</th><th class="num">RG-8X</th><th class="num">RG-213</th><th class="num">LMR-240</th><th class="num">LMR-400</th></tr></thead>
+        <tbody><tr><td><strong>1.8 MHz · 160 m</strong></td><td class="num">0.55</td><td class="num">0.40</td><td class="num">0.23</td><td class="num">0.33</td><td class="num">0.16</td></tr><tr><td><strong>3.5 MHz · 80 m</strong></td><td class="num">0.79</td><td class="num">0.55</td><td class="num">0.32</td><td class="num">0.45</td><td class="num">0.23</td></tr><tr><td><strong>7 MHz · 40 m</strong></td><td class="num">1.15</td><td class="num">0.76</td><td class="num">0.46</td><td class="num">0.64</td><td class="num">0.33</td></tr><tr><td><strong>14 MHz · 20 m</strong></td><td class="num">1.67</td><td class="num">1.07</td><td class="num">0.66</td><td class="num">0.91</td><td class="num">0.46</td></tr><tr><td><strong>21 MHz · 15 m</strong></td><td class="num">2.08</td><td class="num">1.33</td><td class="num">0.82</td><td class="num">1.12</td><td class="num">0.57</td></tr><tr><td><strong>28 MHz · 10 m</strong></td><td class="num">2.42</td><td class="num">1.55</td><td class="num">0.95</td><td class="num">1.29</td><td class="num">0.65</td></tr><tr><td><strong>50 MHz · 6 m</strong></td><td class="num">3.30</td><td class="num">2.10</td><td class="num">1.30</td><td class="num">1.73</td><td class="num">0.88</td></tr><tr><td><strong>144 MHz · 2 m</strong></td><td class="num">6.04</td><td class="num">3.77</td><td class="num">2.29</td><td class="num">2.95</td><td class="num">1.50</td></tr><tr><td><strong>430 MHz · 70 cm</strong></td><td class="num">12.10</td><td class="num">6.88</td><td class="num">4.35</td><td class="num">5.16</td><td class="num">2.65</td></tr></tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>RG-58C/U</strong> — Belden 8262. Thin and lossy: 3.3 dB per 100 ft at 50 MHz, 21.5 dB at 1 GHz.</li>
+      <li><strong>RG-8X</strong> — Belden 9258. About two-thirds of RG-58's loss, still flexible enough for a shack jumper.</li>
+      <li><strong>RG-213/U</strong> — Belden 8267. Solid polyethylene, thick (0.405 in): 1.3 dB per 100 ft at 50 MHz.</li>
+      <li><strong>LMR-240</strong> — Times Microwave. Closed-form datasheet fit k₁·√f + k₂·f (dB/100 ft): 0.24208·√f + 0.00033·f.</li>
+      <li><strong>LMR-400</strong> — Times Microwave, the same diameter as RG-213 but roughly half its loss: 0.9 dB per 100 ft at 50 MHz and 2.7 dB at 450 MHz.</li>
+    </ul>
+    <p>These figures are <strong>datasheet-based estimates</strong>. Real loss depends on temperature, connector quality and count (allow about 0.1–0.3 dB per connector pair), water in the shield, and the actual SWR along the line. Manufacturers publish typical values at VSWR 1.0; a mismatched line is always a little lossier than the matched table suggests, which is exactly the extra-loss line this calculator adds.</p>
+
+    <h2>SWR &amp; coax FAQ</h2>
+    <div class="faq-item"><h2>How do I calculate SWR from forward and reflected power?</h2><p>First Γ = √(reflected ÷ forward), then SWR = (1 + Γ) ÷ (1 − Γ). For 100 W forward and 11.1 W reflected, Γ = 0.333 and SWR = 2.0 : 1.</p></div>
+    <div class="faq-item"><h2>What SWR is good for an HF antenna?</h2><p>Below 1.5 : 1 is excellent; up to 2.0 : 1 is fine for most transmitters without a tuner; 3.0 : 1 is the usual limit for an external antenna tuner. What matters most is where the antenna is actually resonant — see the <a href="../antenna-length/">antenna length calculator</a>.</p></div>
+    <div class="faq-item"><h2>What is the difference between SWR and return loss?</h2><p>Return loss is the same mismatch expressed in dB: RL = −20 log₁₀|Γ|. SWR 1.5 : 1 ≈ 14 dB, 2.0 : 1 ≈ 9.5 dB, 3.0 : 1 ≈ 6.0 dB. Higher return loss means a better match.</p></div>
+    <div class="faq-item"><h2>How much power is lost at a 2.0 : 1 SWR?</h2><p>11.1 % of the forward power is reflected (10 log₁₀(0.889) = −0.51 dB of mismatch loss). With a lossy feed line some of that reflected energy is lost on the way back, so the real penalty depends on the cable — calculate it above.</p></div>
+    <div class="faq-item"><h2>Why is a 4 : 1 SWR from a 50 Ω line into a 200 Ω load?</h2><p>Γ = (200 − 50) ÷ (200 + 50) = 0.6, so SWR = 1.6 ÷ 0.4 = 4 : 1 (General pool G9A09). A 10 Ω load on the same line gives 5 : 1 (G9A10).</p></div>
+    <div class="faq-item"><h2>Does an antenna tuner fix a bad SWR?</h2><p>A tuner at the transmitter brings the impedance the rig sees back to 50 Ω (G9A08, G9A12) but does not change the SWR on the feed line itself — a 5 : 1 SWR on the line stays 5 : 1. If the cable is lossy, the tuner simply hides loss; use the coax calculator to see how much.</p></div>
+
+    <h2>Related Ham Radio General pool questions (G5 &amp; G9)</h2>
+    <ul class="qref-list"><li><a href="../../pool/g9/#G9A02"><strong>G9A02</strong></a> — What is the relationship between high standing wave ratio (SWR) and transmission line loss? <span class="tiny">(answer: B)</span></li><li><a href="../../pool/g9/#G9A04"><strong>G9A04</strong></a> — What causes reflected power at an antenna’s feed point? <span class="tiny">(answer: C)</span></li><li><a href="../../pool/g9/#G9A05"><strong>G9A05</strong></a> — How does the attenuation of coaxial cable change with increasing frequency? <span class="tiny">(answer: B)</span></li><li><a href="../../pool/g9/#G9A06"><strong>G9A06</strong></a> — In what units is RF feed line loss usually expressed? <span class="tiny">(answer: D)</span></li><li><a href="../../pool/g9/#G9A08"><strong>G9A08</strong></a> — If the SWR on a feed line to the antenna is 5:1, and a matching network at the transmitter end is adjusted to present a 1:1 SWR to the transmitter, what is the resulting SWR on the feed line? <span class="tiny">(answer: B)</span></li><li><a href="../../pool/g9/#G9A09"><strong>G9A09</strong></a> — What standing wave ratio results from connecting a 50-ohm feed line to a 200-ohm resistive load? <span class="tiny">(answer: A)</span></li><li><a href="../../pool/g9/#G9A10"><strong>G9A10</strong></a> — What standing wave ratio results from connecting a 50-ohm feed line to a 10-ohm resistive load? <span class="tiny">(answer: D)</span></li><li><a href="../../pool/g9/#G9A11"><strong>G9A11</strong></a> — What is the effect of transmission line loss on SWR measured at the input to the line? <span class="tiny">(answer: A)</span></li><li><a href="../../pool/g5/#G5B10"><strong>G5B10</strong></a> — What percentage of power loss is equivalent to a loss of 1 dB? <span class="tiny">(answer: C)</span></li></ul>
+
+    <h2>Sources and method</h2>
+    <ul>
+      <li>Coax attenuation: Belden technical data sheets 8262 (RG-58C/U), 9258 (RG-8X), 8267 (RG-213); Times Microwave LMR-240 and LMR-400 datasheets (typical attenuation, VSWR 1.0, +25 °C). Values between table points are interpolated log–log.</li>
+      <li>SWR, return loss and mismatch-loss formulas are the standard transmission-line relations; the feed-line SWR calculation uses Γ<sub>in</sub> = Γ<sub>load</sub> · 10<sup>−L/10</sup> and total loss = L + 10 log₁₀[(1 − Γ<sub>in</sub>²)/(1 − Γ<sub>load</sub>²)].</li>
+      <li>Question wording and answers: NCVEC 2027–2031 General Class question pool (public domain).</li>
+    </ul>
+    <div class="notice"><strong>Independent tool</strong><span>Cable loss figures are nominal datasheet values, not a measurement of your installation.Not affiliated with ARRL, NCVEC, or FCC. Reference only — not legal authorization. FCC rule text checked 2026-12-29 against eCFR 47 CFR Part 97 (title 47 current as of 12/23/2026).</span></div>
+
+    <h2>Next steps</h2>
+    <p><a href="../antenna-length/">Cut an antenna to the right length →</a> · <a href="../band-plan/">Look up a frequency in the US band plan →</a> · <a href="../../pool/g9/">All G9 antennas &amp; feed lines questions →</a> · <a href="../../cheat-sheet/">Exam-day cheat sheet →</a> · <a href="../../exam/">Take the 35-question practice exam →</a></p>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="card cta-card" style="padding:28px 30px">
+      <div class="grid grid-2" style="align-items:center">
+        <div>
+          <p class="eyebrow" style="color:var(--green-600)">The complete study guide</p>
+          <h2 style="margin-bottom:.4rem">Ham Radio General Class License Study Guide 2027–2031</h2>
+          <p style="color:var(--muted);margin-bottom:.5rem">All 415 Official Exam Questions with Answers, Plain-English Explanations, and 3 Full-Length Practice Tests</p>
+          <p class="tiny" style="margin-bottom:.8rem">281 pages · 10 subelement overviews · both official diagrams · 3 full-length practice tests · 130-term glossary · &lt;span class=&quot;badge badge-green&quot;&gt;Available on Amazon&lt;/span&gt;</p>
+          <div class="cta-row"><a class="btn btn-primary btn-small" href="https://www.amazon.com/dp/B0HY75RRVT" target="_blank" rel="noopener">Kindle · $12.99</a><a class="btn btn-ghost btn-small" href="https://www.amazon.com/dp/B0HY7BZCNP" target="_blank" rel="noopener">Paperback · $17.99</a><a class="btn btn-ghost btn-small" href="../../study-guide/">See inside the book →</a></div>
+          
+        </div>
+        <div>
+          <p class="eyebrow" style="color:var(--green-600)">Quick review</p>
+          <h3 style="margin-bottom:.3rem">Ham Radio General 2027–2031 Exam-Day Cram Sheet — $4.99</h3>
+          <p style="color:var(--muted);font-size:.92rem">2-page printable PDF — General band chart, formulas, units, phonetic alphabet, Q signals and the numbers to memorize</p>
+          <div class="cta-row"><a class="btn btn-primary btn-small" href="https://clipster32.gumroad.com/l/ham-radio-general-2027-2031-cram-sheet" target="_blank" rel="noopener">Get the cheat sheet — $4.99 on Gumroad</a><a class="btn btn-ghost btn-small" href="../../cheat-sheet/">What's inside →</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-brand"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#0F3327"/><rect x="8" y="8" width="24" height="24" rx="3" fill="none" stroke="#E9B949" stroke-width="2.6"/><path d="M20 11.5v17M11.5 20h17" stroke="#E9B949" stroke-width="1.8" opacity=".55"/><circle cx="20" cy="20" r="3.4" fill="#E9B949"/></svg><span>Window Maker</span></div>
+      <p class="footer-about">Free practice tests and study tools for the FCC General Class (Element 3) amateur radio exam, built on the public-domain NCVEC 2027–2031 question pool.</p>
+    </div>
+    <div>
+      <h2>Practice</h2>
+      <ul>
+        <li><a href="../../exam/">Practice exam</a></li>
+        <li><a href="../../pool/">Question pool (415)</a></li>
+        <li><a href="../../what-changed/">What changed for 2027–2031</a></li>
+        <li><a href="../../diagrams/">Diagrams G5-1 &amp; G7-1</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Tools</h2>
+      <ul>
+        <li><a href="../../tools/">All Ham Radio tools</a></li>
+        <li><a href="../../tools/antenna-length/">Antenna length calculator</a></li>
+        <li><a href="../../tools/swr-coax/">SWR &amp; coax loss calculator</a></li>
+        <li><a href="../../tools/band-plan/">Band plan lookup</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Books &amp; sheet</h2>
+      <ul>
+        <li><a href="../../study-guide/">General Class study guide</a></li>
+        <li><a href="../../cheat-sheet/">Exam-day cheat sheet</a></li>
+        <li><a href="https://www.amazon.com/dp/B0HY75RRVT" target="_blank" rel="noopener">General guide on Amazon</a></li>
+        <li><a href="https://www.amazon.com/dp/B0HY7PQMKZ" target="_blank" rel="noopener">Technician guide on Amazon</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Site</h2>
+      <ul>
+        <li><a href="../../faq/">FAQ</a></li>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../privacy/">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>Not affiliated with ARRL, NCVEC, or FCC. Practice questions are derived from the public-domain NCVEC 2027–2031 General Class question pool. Question pool: NCVEC Public Release, December 24, 2026 · Effective July 1, 2027 – June 30, 2031 (415 questions, 35 exam groups).</p>
+    <p>© 2026 Window Maker. Free study tool — no account required.</p>
+  </div>
+</footer>
+
+<script id="swr-data" type="application/json">{"cables":[{"id":"rg58","name":"RG-58C/U","short":"RG-58","vf":0.66,"size":"0.195\"","kind":"table","points":[[1,0.4],[10,1.4],[50,3.3],[100,4.9],[200,7.3],[400,11.5],[700,17.0],[900,20.0],[1000,21.5]],"source":"Belden 8262 (RG-58C/U) technical data sheet, rev. 02-20-2026","url":"https://catalog.belden.com/techdata/en/8262_techdata.pdf","note":"Thin, flexible, high loss — fine for short jumpers and QRP; 21.5 dB/100 ft at 1 GHz."},{"id":"rg8x","name":"RG-8X","short":"RG-8X","vf":0.78,"size":"0.242\"","kind":"table","points":[[1,0.3],[10,0.9],[50,2.1],[100,3.1],[200,4.5],[400,6.6],[700,9.1],[900,10.7],[1000,11.2]],"source":"Belden 9258 (RG-8X) technical data sheet, rev. 02-20-2026","url":"https://catalog.belden.com/techdata/EN/9258_techdata.pdf","note":"Popular \"mini RG-8\" — about half the loss of RG-58 at HF, still easy to route."},{"id":"rg213","name":"RG-213/U","short":"RG-213","vf":0.66,"size":"0.405\"","kind":"table","points":[[1,0.17],[10,0.55],[50,1.3],[100,1.9],[200,2.7],[400,4.1],[700,6.5],[900,7.6],[1000,8.0]],"source":"Belden 8267 (RG-213) technical data sheet, rev. 02-20-2026","url":"https://catalog.belden.com/techdata/EN/8267%5Ftechdata.pdf","note":"Thick solid-PE coax with a braided shield: low HF loss, stiff and heavy."},{"id":"lmr240","name":"LMR-240","short":"LMR-240","vf":0.83,"size":"0.240\"","kind":"formula","k1":0.24208,"k2":0.00033,"points":[[30,1.3],[50,1.7],[150,3.0],[220,3.7],[450,5.3],[900,7.6],[1500,9.9],[2500,12.9]],"source":"Times Microwave LMR-240 datasheet (typical attenuation, VSWR 1.0, +25 °C)","url":"https://timesmicrowave.com/wp-content/uploads/2022/06/lmr-240-datasheet.pdf","note":"Foam-dielectric, foil + braid: RG-8X-sized cable with noticeably less VHF/UHF loss."},{"id":"lmr400","name":"LMR-400","short":"LMR-400","vf":0.86,"size":"0.405\"","kind":"formula","k1":0.12229,"k2":0.00026,"points":[[30,0.7],[50,0.9],[150,1.5],[220,1.9],[450,2.7],[900,3.9],[1500,5.1],[2500,6.8]],"source":"Times Microwave LMR-400 datasheet (typical attenuation, VSWR 1.0, +25 °C)","url":"https://timesmicrowave.com/wp-content/uploads/2022/06/lmr-400-datasheet.pdf","note":"The standard low-loss HF/VHF/UHF feed line: roughly half the loss of RG-213 above 100 MHz."}]}</script>
+<script src="../../assets/js/tool-swr.js" defer></script>
+</body>
+</html>
