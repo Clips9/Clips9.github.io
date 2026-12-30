@@ -543,7 +543,7 @@
     }
     var reviewNote = g.status === 'live' ? '' : '<p class="tiny">Coming soon on Amazon — in final review. These links go live when the listing is published.</p>';
     var csBtn = cs.url
-      ? '<a class="btn btn-primary btn-small" href="' + esc(cs.url) + '" target="_blank" rel="noopener">Get the cheat sheet — ' + esc(cs.price) + '</a>'
+      ? '<a class="btn btn-primary btn-small" href="' + esc(cs.url) + '" target="_blank" rel="noopener" data-outbound="gumroad" data-placement="exam-result-cheat" data-utm-content="' + esc(cs.utmContent || 'exam') + '">Get the cheat sheet — ' + esc(cs.price) + '</a>'
       : '<span class="btn btn-disabled btn-small" aria-disabled="true">Cheat sheet — coming soon</span>';
     return '' +
       '<h2>' + esc(head) + '</h2>' +
@@ -551,8 +551,8 @@
         '<h3>' + esc(g.title) + '</h3>' +
         '<p>' + esc(g.subtitle) + '</p>' +
         '<div class="cta-row">' +
-          '<a class="btn btn-primary btn-small" href="' + esc(g.kindleUrl) + '" target="_blank" rel="noopener">Kindle · ' + esc(g.kindlePrice) + '</a>' +
-          '<a class="btn btn-ghost btn-small" href="' + esc(g.paperbackUrl) + '" target="_blank" rel="noopener">Paperback · ' + esc(g.paperbackPrice) + '</a>' +
+          '<a class="btn btn-primary btn-small" href="' + esc(g.kindleUrl) + '" target="_blank" rel="noopener" data-outbound="amazon" data-asin="' + esc(g.kindleAsin || '') + '" data-placement="exam-result-general-kindle">Kindle · ' + esc(g.kindlePrice) + '</a>' +
+          '<a class="btn btn-ghost btn-small" href="' + esc(g.paperbackUrl) + '" target="_blank" rel="noopener" data-outbound="amazon" data-asin="' + esc(g.paperbackAsin || '') + '" data-placement="exam-result-general-paperback">Paperback · ' + esc(g.paperbackPrice) + '</a>' +
         '</div>' + reviewNote +
       '</div>' +
       '<div class="cta-product">' +
@@ -560,7 +560,7 @@
         '<p>' + esc(cs.subtitle) + '</p>' +
         '<div class="cta-row">' + csBtn + '</div>' +
       '</div>' +
-      '<div class="cta-product"><p>Upgrading from Technician? <a href="' + esc(t.kindleUrl) + '" target="_blank" rel="noopener">' + esc(t.shortTitle) + ' →</a></p></div>';
+      '<div class="cta-product"><p>Upgrading from Technician? <a href="' + esc(t.kindleUrl) + '" target="_blank" rel="noopener" data-outbound="amazon" data-asin="' + esc(t.kindleAsin || '') + '" data-placement="exam-result-technician-kindle">' + esc(t.shortTitle) + ' →</a></p></div>';
   }
 
   function renderReview() {
